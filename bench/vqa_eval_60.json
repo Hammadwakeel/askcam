@@ -1263,5 +1263,17 @@
     "surfers"
    ]
   }
+ ],
+ "warmup": [
+  {
+   "image_id": 540529,
+   "image_url": "http://images.cocodataset.org/val2014/COCO_val2014_000000540529.jpg",
+   "question": "What is in the foreground?"
+  },
+  {
+   "image_id": 383846,
+   "image_url": "http://images.cocodataset.org/val2014/COCO_val2014_000000383846.jpg",
+   "question": "What is the cat inside of?"
+  }
  ]
 }

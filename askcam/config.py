@@ -26,9 +26,9 @@ class Settings:
     loop: bool = True  # loop file sources (simulated live camera)
     realtime: bool = True  # pace file sources at their native FPS
     # keyframe sampler
-    scene_threshold: float = 0.18  # combined scene-change score that triggers a keyframe
-    min_interval_s: float = 2.0  # never caption more often than this
-    max_interval_s: float = 20.0  # caption at least this often, even in a static scene
+    scene_threshold: float = 0.12  # combined scene-change score that triggers a keyframe
+    min_interval_s: float = 3.0  # never caption more often than this
+    max_interval_s: float = 10.0  # caption at least this often, even in a static scene
     # VLM (Ollama HTTP API)
     ollama_url: str = "http://localhost:11434"
     vlm_model: str = "qwen3-vl:2b"

@@ -68,11 +68,26 @@ def main() -> None:
         if all(len(v) >= PER_TYPE for v in picked.values()):
             break
     items = picked["yes/no"] + picked["number"] + picked["other"]
+    # two extra images (not in the eval set) used only to warm up the model before timing
+    warmup = []
+    for a in anns:
+        if a["image_id"] not in used_images:
+            warmup.append(
+                {
+                    "image_id": a["image_id"],
+                    "image_url": COCO_URL.format(a["image_id"]),
+                    "question": q_by_id[a["question_id"]]["question"],
+                }
+            )
+            used_images.add(a["image_id"])
+        if len(warmup) == 2:
+            break
     out = {
         "name": "vqav2-val-60",
         "source": "VQAv2 validation (https://visualqa.org), annotations CC BY 4.0; images COCO val2014",
         "sampling": f"seed {SEED}, {PER_TYPE} per answer type, one question per image",
         "items": items,
+        "warmup": warmup,
     }
     Path(args.out).write_text(json.dumps(out, indent=1), encoding="utf-8")
     print(f"wrote {len(items)} items to {args.out}")
@@ -80,7 +95,7 @@ def main() -> None:
         return
     img_dir = Path(args.images)
     img_dir.mkdir(parents=True, exist_ok=True)
-    for it in items:
+    for it in items + warmup:
         dst = img_dir / f"{it['image_id']}.jpg"
         if not dst.exists():
             urllib.request.urlretrieve(it["image_url"], dst)

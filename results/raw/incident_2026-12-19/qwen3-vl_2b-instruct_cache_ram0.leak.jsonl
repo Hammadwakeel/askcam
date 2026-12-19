@@ -1,0 +1,32 @@
+{"i": -1, "stage": "loaded", "avail_mb": 3323, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "baseline": {"avail_mb": 5987, "swap_used_mb": 1, "nvmap_mb": null}}
+{"i": 0, "total_s": 2.93, "avail_mb": 3091, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1059, "answer": "no"}
+{"i": 1, "total_s": 2.51, "avail_mb": 3030, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1046, "answer": "no"}
+{"i": 2, "total_s": 2.642, "avail_mb": 3054, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1101, "answer": "yes"}
+{"i": 3, "total_s": 2.699, "avail_mb": 2930, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1101, "answer": "yes"}
+{"i": 4, "total_s": 2.507, "avail_mb": 2947, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1057, "answer": "yes"}
+{"i": 5, "total_s": 2.425, "avail_mb": 2898, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1045, "answer": "yes"}
+{"i": 6, "total_s": 2.582, "avail_mb": 2894, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1103, "answer": "no"}
+{"i": 7, "total_s": 2.586, "avail_mb": 2940, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1101, "answer": "no"}
+{"i": 8, "total_s": 2.581, "avail_mb": 2890, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1104, "answer": "yes"}
+{"i": 9, "total_s": 2.569, "avail_mb": 2939, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1100, "answer": "yes"}
+{"i": 10, "total_s": 2.456, "avail_mb": 2890, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1055, "answer": "no"}
+{"i": 11, "total_s": 2.459, "avail_mb": 2939, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1059, "answer": "yes"}
+{"i": 12, "total_s": 2.457, "avail_mb": 2891, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1060, "answer": "yes"}
+{"i": 13, "total_s": 2.463, "avail_mb": 2936, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1056, "answer": "yes"}
+{"i": 14, "total_s": 2.532, "avail_mb": 2889, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1089, "answer": "yes"}
+{"i": 15, "total_s": 2.466, "avail_mb": 2938, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1060, "answer": "no"}
+{"i": 16, "total_s": 2.494, "avail_mb": 2889, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1084, "answer": "yes"}
+{"i": 17, "total_s": 2.544, "avail_mb": 2936, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1088, "answer": "yes"}
+{"i": 18, "total_s": 2.446, "avail_mb": 2886, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1056, "answer": "yes"}
+{"i": 19, "total_s": 2.584, "avail_mb": 2932, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1103, "answer": "yes"}
+{"i": 20, "total_s": 2.555, "avail_mb": 2882, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1086, "answer": "2"}
+{"i": 21, "total_s": 2.531, "avail_mb": 2930, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1085, "answer": "4"}
+{"i": 22, "total_s": 2.433, "avail_mb": 2883, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1048, "answer": "3"}
+{"i": 23, "total_s": 2.556, "avail_mb": 2930, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1105, "answer": "two"}
+{"i": 24, "total_s": 2.448, "avail_mb": 2882, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1059, "answer": "2"}
+{"i": 25, "total_s": 2.571, "avail_mb": 2928, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1102, "answer": "2"}
+{"i": 26, "total_s": 2.473, "avail_mb": 2882, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1057, "answer": "3"}
+{"i": 27, "total_s": 2.505, "avail_mb": 2929, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1057, "answer": "shallow"}
+{"i": 28, "total_s": 2.477, "avail_mb": 2880, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1062, "answer": "3"}
+{"i": 29, "total_s": 2.603, "avail_mb": 2930, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1080, "answer": "1"}
+{"summary": {"model": "qwen3-vl:2b-instruct", "tag": "cache_ram0", "requests": 30, "aborted": null, "baseline": {"avail_mb": 5987, "swap_used_mb": 1, "nvmap_mb": null}, "after_load": {"avail_mb": 3323, "swap_used_mb": 1, "nvmap_mb": null}, "after_unload": {"avail_mb": 5970, "swap_used_mb": 1, "nvmap_mb": null}}}

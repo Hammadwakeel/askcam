@@ -1,0 +1,21 @@
+{"i": -1, "stage": "loaded", "avail_mb": 3441, "swap_used_mb": 0, "nvmap_mb": null, "runner_rss_mb": null, "baseline": {"avail_mb": 6867, "swap_used_mb": 0, "nvmap_mb": null}}
+{"i": 0, "total_s": 3.396, "avail_mb": 3214, "swap_used_mb": 0, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1059, "answer": "no"}
+{"i": 1, "total_s": 2.622, "avail_mb": 3028, "swap_used_mb": 0, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1046, "answer": "no"}
+{"i": 2, "total_s": 2.767, "avail_mb": 2935, "swap_used_mb": 0, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1101, "answer": "yes"}
+{"i": 3, "total_s": 2.808, "avail_mb": 2692, "swap_used_mb": 0, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1101, "answer": "yes"}
+{"i": 4, "total_s": 2.588, "avail_mb": 2589, "swap_used_mb": 0, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1057, "answer": "yes"}
+{"i": 5, "total_s": 2.461, "avail_mb": 2422, "swap_used_mb": 0, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1045, "answer": "yes"}
+{"i": 6, "total_s": 2.663, "avail_mb": 2306, "swap_used_mb": 0, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1103, "answer": "no"}
+{"i": 7, "total_s": 2.723, "avail_mb": 2230, "swap_used_mb": 0, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1101, "answer": "no"}
+{"i": 8, "total_s": 2.742, "avail_mb": 2062, "swap_used_mb": 0, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1104, "answer": "yes"}
+{"i": 9, "total_s": 2.665, "avail_mb": 1988, "swap_used_mb": 0, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1100, "answer": "yes"}
+{"i": 10, "total_s": 2.605, "avail_mb": 1820, "swap_used_mb": 0, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1055, "answer": "no"}
+{"i": 11, "total_s": 2.626, "avail_mb": 1764, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1059, "answer": "yes"}
+{"i": 12, "total_s": 2.654, "avail_mb": 1595, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1060, "answer": "yes"}
+{"i": 13, "total_s": 2.68, "avail_mb": 1555, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1056, "answer": "yes"}
+{"i": 14, "total_s": 2.728, "avail_mb": 1371, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1089, "answer": "yes"}
+{"i": 15, "total_s": 2.678, "avail_mb": 1343, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1060, "answer": "no"}
+{"i": 16, "total_s": 2.67, "avail_mb": 1179, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1084, "answer": "yes"}
+{"i": 17, "total_s": 2.75, "avail_mb": 1128, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1088, "answer": "yes"}
+{"i": 18, "total_s": 2.663, "avail_mb": 936, "swap_used_mb": 1, "nvmap_mb": null, "runner_rss_mb": null, "prompt_tokens": 1056, "answer": "yes"}
+{"summary": {"model": "qwen3-vl:2b-instruct", "tag": "v0.40.24", "requests": 19, "aborted": "MemAvailable 936 MB < 1000 MB", "baseline": {"avail_mb": 6867, "swap_used_mb": 0, "nvmap_mb": null}, "after_load": {"avail_mb": 3441, "swap_used_mb": 0, "nvmap_mb": null}, "after_unload": {"avail_mb": 5981, "swap_used_mb": 1, "nvmap_mb": null}}}
