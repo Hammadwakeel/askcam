@@ -44,8 +44,8 @@
 <header>
   <h1>Ask<span>Cam</span></h1>
   <span class="pill" id="model">model: ...</span>
-  <span class="pill" id="device">offline · on-device</span>
-  <span class="pill" id="clock">--:--:--</span>
+  <span class="pill" id="device">offline · runs on the edge device</span>
+  <span class="pill" id="stats">captions: -</span>
 </header>
 <main>
   <div class="left">
@@ -85,7 +85,9 @@ async function refreshHealth() {
   try {
     const h = await (await fetch("/api/health")).json();
     $("model").textContent = "VLM: " + (h.vlm_model || "?") + (h.detector ? " · " + h.detector : "");
-    if (h.frame_time) $("frametime").textContent = hhmmss(h.frame_time);
+    if (h.frame_time) $("frametime").textContent = "frame " + hhmmss(h.frame_time);
+    const s = h.stats || {};
+    if (s.captions != null) $("stats").textContent = `captions: ${s.captions}` + (s.last_caption_s ? ` · last ${s.last_caption_s.toFixed(1)} s` : "");
   } catch (e) {}
 }
 async function refreshEvents() {
@@ -106,9 +108,10 @@ function addMsg(cls, html) {
 async function ask(q) {
   if (!q) return;
   addMsg("q", esc(q));
-  const pending = addMsg("a", '<span class="typing">thinking on the Jetson...</span>');
+  const pending = addMsg("a", '<span class="typing">working on the device... <span class="el">0.0</span> s</span>');
   $("send").disabled = true;
   const t0 = performance.now();
+  const timer = setInterval(() => { const el = pending.querySelector(".el"); if (el) el.textContent = ((performance.now() - t0) / 1000).toFixed(1); }, 100);
   try {
     const r = await fetch("/api/ask", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({question: q})});
     const d = await r.json();
@@ -122,11 +125,10 @@ async function ask(q) {
       (cites ? `<div class="cites">${cites}</div>` : "");
   } catch (e) {
     pending.innerHTML = "Error: " + esc(e.message);
-  } finally { $("send").disabled = false; $("chat").scrollTop = 1e9; refreshEvents(); }
+  } finally { clearInterval(timer); $("send").disabled = false; $("chat").scrollTop = 1e9; refreshEvents(); }
 }
 $("f").addEventListener("submit", (e) => { e.preventDefault(); const q = $("q").value.trim(); $("q").value = ""; ask(q); });
 document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => ask(b.textContent)));
-setInterval(() => { $("clock").textContent = new Date().toTimeString().slice(0, 8); }, 500);
 setInterval(refreshHealth, 2000); setInterval(refreshEvents, 3000);
 refreshFrame(); refreshHealth(); refreshEvents();
 window.askcam = { ask };

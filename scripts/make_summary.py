@@ -1,0 +1,156 @@
+"""Generate results/summary.md from the raw benchmark logs under results/raw/ (no hand-typed numbers).
+
+python scripts/make_summary.py
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+RAW = ROOT / "results" / "raw"
+
+LICENCES = {
+    "qwen3-vl:2b-instruct": "Apache-2.0 (Qwen3-VL-2B-Instruct)",
+    "moondream": "Apache-2.0 (moondream2, 2024 release in Ollama)",
+    "gemma3:4b": "Gemma Terms of Use (Gemma 3 4B IT)",
+}
+MODEL_ORDER = ["qwen3-vl:2b-instruct", "moondream", "gemma3:4b"]
+
+
+def f(v, nd=2, unit=""):
+    if v is None:
+        return "n/a"
+    if isinstance(v, (int, float)):
+        return f"{v:.{nd}f}{unit}"
+    return str(v)
+
+
+def load_vlm() -> dict[str, dict[str, dict]]:
+    out: dict[str, dict[str, dict]] = {}
+    for p in sorted(RAW.glob("dfl-worker*/*.summary.json")):
+        d = json.loads(p.read_text())
+        out.setdefault(p.parent.name, {})[d["model"]] = d
+    return out
+
+
+def vlm_tables(data) -> list[str]:
+    lines = []
+    for host, models in data.items():
+        any_m = next(iter(models.values()))
+        lines += [
+            f"### {host} ({' / '.join(any_m['nvpmodel'][:1])}, Ollama {any_m['ollama_version']})",
+            "",
+            "| model | quant | size in memory (Ollama) | load s | TTFT 1 image p50 / p95 s | VQA answer p50 s "
+            "| decode tok/s (128-token captions) | text-only TTFT p50 s | peak RAM above idle MB "
+            "| board peak RAM MB | idle / active board power W | GPU util % |",
+            "|---|---|---|---|---|---|---|---|---|---|---|---|",
+        ]
+        for m in [x for x in MODEL_ORDER if x in models]:
+            d = models[m]
+            ps = (d.get("ollama_ps") or [{}])[0]
+            q = (ps.get("details") or {}).get("quantization_level", "?")
+            size = ps.get("size")
+            vram = ps.get("size_vram")
+            size_s = (
+                f"{size / 1e9:.2f} GB" + ("" if size == vram else f" ({vram / 1e9:.2f} GB on GPU)")
+                if size
+                else "?"
+            )
+            lines.append(
+                f"| {m} | {q} | {size_s} | {f(d['load_wall_s'], 1)} | {f(d['ttft_image_p50_s'])} / "
+                f"{f(d['ttft_image_p95_s'])} | {f(d['vqa_total_p50_s'])} | {f(d['caption_decode_tps_mean'], 1)} | "
+                f"{f(d['text_ttft_p50_s'])} | {f(d['peak_ram_delta_mb'], 0)} | {f(d['peak_ram_mb'], 0)} / "
+                f"{f(d['ram_total_mb'], 0)} | {f(d['idle_power_mw'] / 1000, 1)} / "
+                f"{f(d['active_power_mw_mean'] / 1000, 1)} | {f(d['gpu_util_pct_mean'], 0)} |"
+            )
+        lines += [
+            "",
+            "| model | VQA accuracy (n) | yes/no | number | other | exact match vs majority | licence |",
+            "|---|---|---|---|---|---|---|",
+        ]
+        for m in [x for x in MODEL_ORDER if x in models]:
+            d = models[m]
+            bt = d["vqa_acc_by_type"]
+            lines.append(
+                f"| {m} | {f(d['vqa_acc'] * 100, 1)}% ({d['n_vqa']}) | {f(bt['yes/no'] * 100, 1)}% | "
+                f"{f(bt['number'] * 100, 1)}% | {f(bt['other'] * 100, 1)}% | {f(d['exact_match'] * 100, 1)}% | "
+                f"{LICENCES.get(m, '?')} |"
+            )
+        lines.append("")
+    return lines
+
+
+def agent_tables() -> list[str]:
+    lines = []
+    for p in sorted(RAW.glob("agent*/agent_summary.json")) + sorted(RAW.glob("*/agent/agent_summary.json")):
+        d = json.loads(p.read_text())
+        hb = d["health_before"]
+        lines += [
+            f"### {p.parent.relative_to(RAW)} (VLM {hb.get('vlm_model')}, detector {hb.get('detector')}, "
+            f"{d['n_questions']} questions, {d['date']})",
+            "",
+            f"Background captioning: {d['n_events']} keyframe captions, caption latency p50 "
+            f"{f(d['caption_latency_s_p50'])} s / p95 {f(d['caption_latency_s_p95'])} s.",
+            "",
+            "| intent | tools | n | agent latency p50 / p95 s | VLM TTFT p50 s | HTTP round trip p50 s |",
+            "|---|---|---|---|---|---|",
+        ]
+        for k, v in d["by_intent"].items():
+            lines.append(
+                f"| {k} | {', '.join(v['tools'])} | {v['n']} | {f(v['latency_s_p50'])} / {f(v['latency_s_p95'])} | "
+                f"{f(v['vlm_ttft_s_p50'])} | {f(v['rtt_s_p50'])} |"
+            )
+        lines.append("")
+    return lines
+
+
+def detector_tables() -> list[str]:
+    lines = []
+    for p in sorted(RAW.glob("*/detector_bench.json")):
+        d = json.loads(p.read_text())
+        lines += [
+            f"### {p.parent.name}: {d['note']}",
+            "",
+            "| model | input | provider | latency p50 / p95 ms | frames |",
+            "|---|---|---|---|---|",
+        ]
+        for r in d["results"]:
+            lines.append(
+                f"| {r['model']} | {r['input']} | {r['provider']} | {f(r['p50_ms'], 1)} / {f(r['p95_ms'], 1)} | "
+                f"{r['n']} |"
+            )
+        lines.append("")
+    return lines
+
+
+def main() -> None:
+    data = load_vlm()
+    lines = [
+        "# AskCam benchmark summary",
+        "",
+        "Generated by `scripts/make_summary.py` from the raw logs in `results/raw/`. Do not edit by hand.",
+        "",
+        "## 1. VLMs on Jetson Orin Nano 8 GB (Ollama, Q4 GGUF, GPU)",
+        "",
+        "Protocol: `bench/bench_vlm.py`. 60 VQAv2 val questions (`bench/vqa_eval_60.json`), one COCO image "
+        "each, greedy decoding, `num_ctx` 4096; TTFT measured on the client (includes image encode + prefill); "
+        "decode tok/s from Ollama's eval counters over 10 captions of up to 128 tokens; memory and power from "
+        "`tegrastats` at 200 ms (board totals: CPU + GPU share the 8 GB). Power is VDD_IN (whole module input).",
+        "",
+        *vlm_tables(data),
+        "## 2. Agent end to end (AskCam running on the Jetson)",
+        "",
+        *agent_tables(),
+        "## 3. Detector for `count(object)`",
+        "",
+        *detector_tables(),
+    ]
+    out = ROOT / "results" / "summary.md"
+    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"wrote {out}")
+
+
+if __name__ == "__main__":
+    main()
