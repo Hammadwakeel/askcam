@@ -1,0 +1,9 @@
+# Pinned runtime dependencies for the AskCam app container (linux/arm64, Python 3.10).
+# The VLM runs in the separate Ollama container; this image needs CPU wheels only.
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+onnxruntime==1.20.1
+fastapi==0.115.6
+uvicorn==0.32.1
+httpx==0.28.1
+pydantic==2.10.4

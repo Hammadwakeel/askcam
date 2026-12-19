@@ -34,10 +34,11 @@ class Settings:
     vlm_model: str = "qwen3-vl:2b"
     embed_model: str = "all-minilm"  # "" -> offline hashing embedder
     vlm_num_ctx: int = 4096
-    vlm_timeout_s: float = 120.0
+    vlm_timeout_s: float = 120.0  # per VLM HTTP request (connect + stream)
+    ask_queue_timeout_s: float = 30.0  # a question waits at most this long for the one in progress
     # detector
     detector: str = "yolox"  # "yolox" (ONNX) or "none"
-    detector_model: str = "models/yolox_s.onnx"
+    detector_model: str = "models/yolox_tiny.onnx"
     detector_conf: float = 0.35
     # memory
     data_dir: str = "data/run"
@@ -48,6 +49,16 @@ class Settings:
     # misc
     image_max_side: int = 768  # frames sent to the VLM are resized to this longest side
     extra: dict = field(default_factory=dict)
+
+    def __post_init__(self) -> None:
+        if not 0 < self.scene_threshold <= 1:
+            raise ValueError("scene_threshold must be in (0, 1]")
+        if not 0 <= self.min_interval_s <= self.max_interval_s:
+            raise ValueError("need 0 <= min_interval_s <= max_interval_s")
+        if self.vlm_timeout_s <= 0 or self.ask_queue_timeout_s < 0:
+            raise ValueError("timeouts must be positive")
+        if not 1 <= self.port <= 65535:
+            raise ValueError("port out of range")
 
     @classmethod
     def from_env(cls, **overrides) -> Settings:

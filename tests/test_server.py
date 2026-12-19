@@ -65,6 +65,34 @@ def test_ask_count_returns_snapshot_url(client):
 
 def test_ask_validation(client):
     assert client.post("/api/ask", json={"question": "  "}).status_code == 400
+    assert client.post("/api/ask", json={"question": "x" * 501}).status_code == 422
+    assert client.post("/api/ask", json={}).status_code == 422
+
+
+def test_busy_returns_503(client):
+    rt = client.app.state.rt
+    rt.ask_queue_timeout_s = 0.05
+    rt.ask_lock.acquire()
+    try:
+        r = client.post("/api/ask", json={"question": "how many people?"})
+    finally:
+        rt.ask_lock.release()
+    assert r.status_code == 503 and "busy" in r.json()["detail"]
+
+
+def test_request_id_header(client):
+    r = client.get("/api/health", headers={"x-request-id": "abc123"})
+    assert r.headers["X-Request-ID"] == "abc123"
+
+
+def test_unhandled_errors_become_json_500(tmp_path):
+    def broken():
+        raise RuntimeError("camera exploded")
+
+    rt = Runtime(agent=None, memory=EventMemory(HashEmbedder()), get_frame=broken)
+    c = TestClient(create_app(rt), raise_server_exceptions=False)
+    r = c.get("/api/health")
+    assert r.status_code == 500 and r.json()["detail"] == "internal error: RuntimeError"
 
 
 def test_snapshot_path_traversal_blocked(client):

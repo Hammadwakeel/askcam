@@ -1,0 +1,61 @@
+# AskCam on a Jetson Orin Nano (JetPack 6):   docker compose up -d   then open http://<jetson-ip>:8080
+# Camera: set ASKCAM_SOURCE to an rtsp:// URL or a file under ./media_in (default: the demo feed,
+# built on first start from two Pexels clips).
+name: askcam
+
+services:
+  ollama:
+    image: ollama/ollama@sha256:f9a92abdf334d4b28a0f4549ba42b155382ed8cfb154e9a88411daa61fad8c60  # 0.40.24
+    runtime: nvidia
+    mem_limit: 5g
+    memswap_limit: 5g
+    environment:
+      NVIDIA_VISIBLE_DEVICES: all
+      OLLAMA_NUM_PARALLEL: "1"
+      OLLAMA_MAX_LOADED_MODELS: "2"   # VLM + the small embedding model
+      OLLAMA_KEEP_ALIVE: 30m
+      # Ollama 0.40 runs llama-server; its RAM prompt cache grows ~125 MB per distinct image
+      # prompt on an 8 GB Jetson until the board runs out of memory. Disable it.
+      LLAMA_ARG_CACHE_RAM: "0"
+    volumes:
+      - ./models/ollama:/root/.ollama
+    ports:
+      - "127.0.0.1:11434:11434"
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    restart: unless-stopped
+
+  models:  # one-shot: pulls the VLM and the embedding model into ./models/ollama
+    image: ollama/ollama@sha256:f9a92abdf334d4b28a0f4549ba42b155382ed8cfb154e9a88411daa61fad8c60
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["/bin/sh", "-c", "ollama pull ${ASKCAM_VLM_MODEL:-qwen3-vl:2b-instruct} && ollama pull all-minilm"]
+    restart: "no"
+
+  askcam:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: askcam:0.1.0
+    depends_on:
+      models:
+        condition: service_completed_successfully
+    environment:
+      ASKCAM_OLLAMA_URL: http://ollama:11434
+      ASKCAM_VLM_MODEL: ${ASKCAM_VLM_MODEL:-qwen3-vl:2b-instruct}
+      ASKCAM_SOURCE: ${ASKCAM_SOURCE:-media_in/camera.mp4}
+      ASKCAM_DETECTOR_MODEL: models/yolox_tiny.onnx
+    command: ["/bin/sh", "-c", "askcam fetch --demo-feed media_in/camera.mp4 && exec askcam serve"]
+    volumes:
+      - ./models:/app/models
+      - ./media_in:/app/media_in
+      - ./data:/app/data
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

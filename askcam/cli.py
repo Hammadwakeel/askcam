@@ -68,6 +68,7 @@ def build_runtime(s, fake: bool = False):
         return {**pipeline.stats, "grabber_fps": round(grabber.fps, 2), "frames": grabber.frames}
 
     rt = Runtime(
+        ask_queue_timeout_s=s.ask_queue_timeout_s,
         agent=agent,
         memory=memory,
         get_frame=grabber.latest,
@@ -103,6 +104,16 @@ def cmd_serve(args) -> int:
     return 0
 
 
+def cmd_fetch(args) -> int:
+    from .assets import build_demo_feed, fetch_detector
+
+    for name in args.detector:
+        print("detector:", fetch_detector(name, Path(args.models_dir)))
+    if args.demo_feed:
+        print("demo feed:", build_demo_feed(Path(args.raw_dir), Path(args.demo_feed)))
+    return 0
+
+
 def cmd_ask(args) -> int:
     import httpx
 
@@ -134,6 +145,12 @@ def main(argv=None) -> int:
     sp.add_argument("--detector-model")
     sp.add_argument("--fake", action="store_true", help="fake VLM (no GPU needed), for UI work")
     sp.set_defaults(func=cmd_serve)
+    sf = sub.add_parser("fetch", help="download detector weights (sha256-checked) and the demo feed")
+    sf.add_argument("--detector", nargs="*", default=["yolox_tiny"], choices=["yolox_s", "yolox_tiny"])
+    sf.add_argument("--models-dir", default="models")
+    sf.add_argument("--demo-feed", default="", help="e.g. media_in/camera.mp4 (downloads 2 Pexels clips)")
+    sf.add_argument("--raw-dir", default="media_in/raw")
+    sf.set_defaults(func=cmd_fetch)
     sa = sub.add_parser("ask", help="ask a running AskCam server")
     sa.add_argument("question")
     sa.add_argument("--server", default="http://localhost:8080")

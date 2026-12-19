@@ -6,7 +6,7 @@
 #   --memory 5g            caps host-side memory of the container.
 set -euo pipefail
 IMAGE="ollama/ollama@sha256:f9a92abdf334d4b28a0f4549ba42b155382ed8cfb154e9a88411daa61fad8c60"  # 0.40.24
-ROOT="${ASKCAM_ROOT:-$HOME/portfolio/askcam}"
+ROOT="${ASKCAM_ROOT:-$(cd "$(dirname "$0")/../.." && pwd)}"  # repo root (not $HOME: this runs under sudo)
 mkdir -p "$ROOT/models/ollama"
 docker rm -f askcam-ollama >/dev/null 2>&1 || true
 docker run -d --name askcam-ollama --runtime nvidia --memory 5g --memory-swap 5g \
