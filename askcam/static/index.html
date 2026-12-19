@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AskCam</title>
+<style>
+  :root { --bg:#0f1115; --panel:#171a21; --line:#262b36; --text:#e6e8ee; --muted:#8b93a7; --accent:#76b900; --q:#1f2a3a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  header { display:flex; align-items:center; gap:14px; padding:12px 20px; border-bottom:1px solid var(--line); }
+  header h1 { font-size:18px; margin:0; letter-spacing:.3px; }
+  header h1 span { color:var(--accent); }
+  .pill { font-size:12px; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:3px 10px; }
+  main { display:grid; grid-template-columns: minmax(0,1.25fr) minmax(360px,1fr); gap:16px; padding:16px 20px; height:calc(100vh - 56px); }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; display:flex; flex-direction:column; min-height:0; }
+  .card h2 { font-size:13px; text-transform:uppercase; letter-spacing:.8px; color:var(--muted); margin:0; padding:10px 14px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; }
+  #live { width:100%; display:block; background:#000; aspect-ratio:16/9; object-fit:contain; }
+  #events { overflow:auto; padding:6px 14px; font-size:13px; flex:1; }
+  .ev { display:flex; gap:10px; padding:6px 0; border-bottom:1px dashed var(--line); }
+  .ev time { color:var(--accent); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .ev .cnt { color:var(--muted); font-size:12px; }
+  #chat { flex:1; overflow:auto; padding:14px; display:flex; flex-direction:column; gap:12px; }
+  .msg { max-width:95%; padding:10px 12px; border-radius:10px; }
+  .msg.q { align-self:flex-end; background:var(--q); }
+  .msg.a { align-self:flex-start; background:#11151c; border:1px solid var(--line); }
+  .meta { font-size:12px; color:var(--muted); margin-top:6px; }
+  .meta b { color:var(--accent); font-weight:600; }
+  .cites { display:flex; gap:8px; margin-top:8px; flex-wrap:wrap; }
+  .cites figure { margin:0; width:150px; }
+  .cites img { width:150px; border-radius:6px; border:1px solid var(--line); display:block; }
+  .cites figcaption { font-size:11px; color:var(--muted); margin-top:2px; }
+  form { display:flex; gap:8px; padding:12px; border-top:1px solid var(--line); }
+  input { flex:1; background:#0b0d11; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:10px 12px; font-size:15px; }
+  button { background:var(--accent); color:#0b0d11; border:0; border-radius:8px; padding:0 16px; font-weight:600; cursor:pointer; }
+  button:disabled { opacity:.5; cursor:wait; }
+  .chips { display:flex; gap:6px; flex-wrap:wrap; padding:0 12px 10px; }
+  .chip { font-size:12px; border:1px solid var(--line); border-radius:999px; padding:3px 10px; color:var(--muted); cursor:pointer; background:none; }
+  .left { display:flex; flex-direction:column; gap:16px; min-height:0; }
+  .typing { color:var(--muted); font-style:italic; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Ask<span>Cam</span></h1>
+  <span class="pill" id="model">model: ...</span>
+  <span class="pill" id="device">offline · on-device</span>
+  <span class="pill" id="clock">--:--:--</span>
+</header>
+<main>
+  <div class="left">
+    <section class="card">
+      <h2><span>Live camera</span><span id="frametime"></span></h2>
+      <img id="live" alt="live camera frame">
+    </section>
+    <section class="card" style="flex:1">
+      <h2><span>Event memory (keyframe captions)</span><span id="evcount"></span></h2>
+      <div id="events"></div>
+    </section>
+  </div>
+  <section class="card">
+    <h2><span>Ask the camera</span><span id="status"></span></h2>
+    <div id="chat"></div>
+    <div class="chips">
+      <button class="chip">What is happening right now?</button>
+      <button class="chip">How many people are there?</button>
+      <button class="chip">What happened in the last minute?</button>
+      <button class="chip">Take a snapshot</button>
+    </div>
+    <form id="f"><input id="q" autocomplete="off" placeholder="e.g. Is the loading area blocked?"><button id="send">Ask</button></form>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const hhmmss = (t) => new Date(t * 1000).toTimeString().slice(0, 8);
+
+function refreshFrame() {
+  const img = new Image();
+  img.onload = () => { $("live").src = img.src; setTimeout(refreshFrame, 200); };
+  img.onerror = () => setTimeout(refreshFrame, 1000);
+  img.src = "/api/frame.jpg?t=" + Date.now();
+}
+async function refreshHealth() {
+  try {
+    const h = await (await fetch("/api/health")).json();
+    $("model").textContent = "VLM: " + (h.vlm_model || "?") + (h.detector ? " · " + h.detector : "");
+    if (h.frame_time) $("frametime").textContent = hhmmss(h.frame_time);
+  } catch (e) {}
+}
+async function refreshEvents() {
+  try {
+    const evs = await (await fetch("/api/events?limit=40")).json();
+    $("evcount").textContent = evs.length + " shown";
+    $("events").innerHTML = evs.map(e => {
+      const cnt = Object.entries(e.counts || {}).map(([k, v]) => v + " " + k).join(", ");
+      return `<div class="ev"><time>${esc(e.time)}</time><div>${esc(e.caption)}${cnt ? `<div class="cnt">${esc(cnt)}</div>` : ""}</div></div>`;
+    }).join("");
+  } catch (e) {}
+}
+function addMsg(cls, html) {
+  const d = document.createElement("div");
+  d.className = "msg " + cls; d.innerHTML = html;
+  $("chat").appendChild(d); $("chat").scrollTop = 1e9; return d;
+}
+async function ask(q) {
+  if (!q) return;
+  addMsg("q", esc(q));
+  const pending = addMsg("a", '<span class="typing">thinking on the Jetson...</span>');
+  $("send").disabled = true;
+  const t0 = performance.now();
+  try {
+    const r = await fetch("/api/ask", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({question: q})});
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.detail || r.status);
+    const rtt = (performance.now() - t0) / 1000;
+    const tools = d.tool_calls.map(t => t.name).join(", ");
+    const cites = d.citations.filter(c => c.snapshot_url).slice(0, 4).map(c =>
+      `<figure><img src="${c.snapshot_url}" alt="snapshot ${esc(c.time)}"><figcaption>[${esc(c.time)}]</figcaption></figure>`).join("");
+    const ttft = d.vlm_ttft_s != null ? ` · VLM first token <b>${d.vlm_ttft_s.toFixed(2)} s</b>` : "";
+    pending.innerHTML = `${esc(d.answer)}<div class="meta">tool: ${esc(tools)} · agent <b>${d.latency_s.toFixed(2)} s</b>${ttft} · round trip ${rtt.toFixed(2)} s</div>` +
+      (cites ? `<div class="cites">${cites}</div>` : "");
+  } catch (e) {
+    pending.innerHTML = "Error: " + esc(e.message);
+  } finally { $("send").disabled = false; $("chat").scrollTop = 1e9; refreshEvents(); }
+}
+$("f").addEventListener("submit", (e) => { e.preventDefault(); const q = $("q").value.trim(); $("q").value = ""; ask(q); });
+document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => ask(b.textContent)));
+setInterval(() => { $("clock").textContent = new Date().toTimeString().slice(0, 8); }, 500);
+setInterval(refreshHealth, 2000); setInterval(refreshEvents, 3000);
+refreshFrame(); refreshHealth(); refreshEvents();
+window.askcam = { ask };
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+# environments
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+# secrets
+.env
+.env.*
+*.pem
+id_*
+# models and weights
+models/
+*.onnx
+*.gguf
+*.engine
+*.pt
+*.safetensors
+# data and raw inputs (downloaded by scripts, never committed)
+data/
+media_in/
+media/raw/
+*.zip
+# scratch
+tmp/
+*.log
+!results/**/*.log
