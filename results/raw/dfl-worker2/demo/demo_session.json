@@ -1,0 +1,288 @@
+[
+ {
+  "question": "What is happening right now?",
+  "answer": "a group of people are crossing the street at a crosswalk. [19:03:23]",
+  "intent": "describe",
+  "tool_calls": [
+   {
+    "name": "describe_now",
+    "args": {
+     "question": "What is happening right now?"
+    },
+    "result": {
+     "text": "a group of people are crossing the street at a crosswalk.",
+     "frame_time": "19:03:23",
+     "vlm_s": 4.449,
+     "ttft_s": 3.9818772459984757
+    },
+    "latency_s": 4.4666688540019095,
+    "error": null
+   }
+  ],
+  "citations": [
+   {
+    "ts": 1798106603.909047,
+    "time": "19:03:23",
+    "snapshot": "20261224-190323-0006536.jpg",
+    "caption": "",
+    "event_id": null,
+    "snapshot_url": "/api/snapshots/20261224-190323-0006536.jpg"
+   }
+  ],
+  "latency_s": 4.466835226980038,
+  "vlm_ttft_s": 3.9818772459984757,
+  "vlm_model": "qwen3-vl:2b-instruct",
+  "states": [
+   "ROUTE",
+   "TOOLS",
+   "COMPOSE",
+   "DONE"
+  ],
+  "asked_at": 1798106608.3844676
+ },
+ {
+  "question": "How many cars are there?",
+  "answer": "I count 5 cars in the live frame [19:03:33] (YOLOX detector).",
+  "intent": "count",
+  "tool_calls": [
+   {
+    "name": "count",
+    "args": {
+     "object": "cars"
+    },
+    "result": {
+     "object": "cars",
+     "classes": [
+      "car"
+     ],
+     "count": 5,
+     "method": "detector",
+     "detector_s": 0.1422,
+     "frame_time": "19:03:33"
+    },
+    "latency_s": 0.1504618279868737,
+    "error": null
+   }
+  ],
+  "citations": [
+   {
+    "ts": 1798106613.3098335,
+    "time": "19:03:33",
+    "snapshot": "20261224-190333-0006771.jpg",
+    "caption": "",
+    "event_id": null,
+    "snapshot_url": "/api/snapshots/20261224-190333-0006771.jpg"
+   }
+  ],
+  "latency_s": 0.15068705001613125,
+  "vlm_ttft_s": null,
+  "vlm_model": "qwen3-vl:2b-instruct",
+  "states": [
+   "ROUTE",
+   "TOOLS",
+   "COMPOSE",
+   "DONE"
+  ],
+  "asked_at": 1798106613.4994333
+ },
+ {
+  "question": "Is the road blocked?",
+  "answer": "yes [19:03:38]",
+  "intent": "describe",
+  "tool_calls": [
+   {
+    "name": "describe_now",
+    "args": {
+     "question": "Is the road blocked?"
+    },
+    "result": {
+     "text": "yes",
+     "frame_time": "19:03:38",
+     "vlm_s": 2.681,
+     "ttft_s": 2.620558140974026
+    },
+    "latency_s": 2.705207072023768,
+    "error": null
+   }
+  ],
+  "citations": [
+   {
+    "ts": 1798106618.4295633,
+    "time": "19:03:38",
+    "snapshot": "20261224-190338-0006899.jpg",
+    "caption": "",
+    "event_id": null,
+    "snapshot_url": "/api/snapshots/20261224-190338-0006899.jpg"
+   }
+  ],
+  "latency_s": 2.7054344060015865,
+  "vlm_ttft_s": 2.620558140974026,
+  "vlm_model": "qwen3-vl:2b-instruct",
+  "states": [
+   "ROUTE",
+   "TOOLS",
+   "COMPOSE",
+   "DONE"
+  ],
+  "asked_at": 1798106621.1521258
+ },
+ {
+  "question": "What happened in the last minute?",
+  "answer": "In the last minute, the scene shifted from a shopping mall interior to a city street at dusk. At [19:03:32], the camera captured pedestrians crossing, cars stopped at red lights, and a taxi in motion, with a total of 5 cars, 8 people, 3 traffic lights, and 1 truck. The view then slightly changed at [19:03:42], showing the same street with pedestrians crossing, cars stopped at a red light, and construction barriers on the road, with 4 cars, 6 people, 2 traffic lights, and no truck. The camera's view remained consistent in capturing the movement of people and vehicles, with the number of people increasing slightly from 8 to 6, and the number of",
+  "intent": "search",
+  "tool_calls": [
+   {
+    "name": "search_events",
+    "args": {
+     "t0": 1798106566.4871142,
+     "t1": 1798106626.4871142,
+     "text": ""
+    },
+    "result": {
+     "t0": "19:02:46",
+     "t1": "19:03:46",
+     "text": "",
+     "n_hits": 8,
+     "event_ids": [
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    "latency_s": 0.0007116029737517238,
+    "error": null
+   }
+  ],
+  "citations": [
+   {
+    "ts": 1798106612.0691202,
+    "time": "19:03:32",
+    "snapshot": "20261224-190332-0006740.jpg",
+    "caption": "A city street at dusk with pedestrians crossing, cars stopped at red lights, and a taxi in motion, all under a security camera's view.",
+    "event_id": 36,
+    "snapshot_url": "/api/snapshots/20261224-190332-0006740.jpg"
+   },
+   {
+    "ts": 1798106622.18929,
+    "time": "19:03:42",
+    "snapshot": "20261224-190342-0006993.jpg",
+    "caption": "A city street at dusk with pedestrians crossing, cars stopped at a red light, and construction barriers on the road.",
+    "event_id": 37,
+    "snapshot_url": "/api/snapshots/20261224-190342-0006993.jpg"
+   }
+  ],
+  "latency_s": 6.731101454002783,
+  "vlm_ttft_s": 0.41551366297062486,
+  "vlm_model": "qwen3-vl:2b-instruct",
+  "states": [
+   "ROUTE",
+   "TOOLS",
+   "COMPOSE",
+   "DONE"
+  ],
+  "asked_at": 1798106633.2185488
+ },
+ {
+  "question": "How many people are there?",
+  "answer": "I count 6 people in the live frame [19:03:58] (YOLOX detector).",
+  "intent": "count",
+  "tool_calls": [
+   {
+    "name": "count",
+    "args": {
+     "object": "people"
+    },
+    "result": {
+     "object": "people",
+     "classes": [
+      "person"
+     ],
+     "count": 6,
+     "method": "detector",
+     "detector_s": 0.1128,
+     "frame_time": "19:03:58"
+    },
+    "latency_s": 0.11957654100842774,
+    "error": null
+   }
+  ],
+  "citations": [
+   {
+    "ts": 1798106638.229864,
+    "time": "19:03:58",
+    "snapshot": "20261224-190358-0007394.jpg",
+    "caption": "",
+    "event_id": null,
+    "snapshot_url": "/api/snapshots/20261224-190358-0007394.jpg"
+   }
+  ],
+  "latency_s": 0.11979184299707413,
+  "vlm_ttft_s": null,
+  "vlm_model": "qwen3-vl:2b-instruct",
+  "states": [
+   "ROUTE",
+   "TOOLS",
+   "COMPOSE",
+   "DONE"
+  ],
+  "asked_at": 1798106638.3694885
+ },
+ {
+  "question": "When did we last see a taxi?",
+  "answer": "We last saw a taxi at [19:02:18].",
+  "intent": "search",
+  "tool_calls": [
+   {
+    "name": "search_events",
+    "args": {
+     "t0": null,
+     "t1": 1798106643.7144933,
+     "text": "we see taxi"
+    },
+    "result": {
+     "t0": null,
+     "t1": "19:04:03",
+     "text": "we see taxi",
+     "n_hits": 8,
+     "event_ids": [
+      1,
+      2,
+      4,
+      13,
+      23,
+      24,
+      25,
+      36
+     ]
+    },
+    "latency_s": 0.031105167989153415,
+    "error": null
+   }
+  ],
+  "citations": [
+   {
+    "ts": 1798106538.4537578,
+    "time": "19:02:18",
+    "snapshot": "20261224-190218-0004901.jpg",
+    "caption": "A city street at dusk with pedestrians crossing, cars stopped at a red light, and a few vehicles on the road, all under the glow of streetlights and traffic signals.",
+    "event_id": 25,
+    "snapshot_url": "/api/snapshots/20261224-190218-0004901.jpg"
+   }
+  ],
+  "latency_s": 0.9957676059566438,
+  "vlm_ttft_s": 0.4520955929765478,
+  "vlm_model": "qwen3-vl:2b-instruct",
+  "states": [
+   "ROUTE",
+   "TOOLS",
+   "COMPOSE",
+   "DONE"
+  ],
+  "asked_at": 1798106644.710566
+ }
+]

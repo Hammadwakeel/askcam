@@ -128,7 +128,7 @@ def agent_tables() -> list[str]:
         d = json.loads(p.read_text())
         hb = d["health_before"]
         lines += [
-            f"### {p.parent.relative_to(RAW)} (VLM {hb.get('vlm_model')}, detector {hb.get('detector')}, "
+            f"### {p.parent.relative_to(RAW).as_posix()} (VLM {hb.get('vlm_model')}, detector {hb.get('detector')}, "
             f"{d['n_questions']} questions, {d['date']})",
             "",
             f"Background captioning: {d['n_events']} keyframe captions, caption latency p50 "
@@ -165,6 +165,25 @@ def detector_tables() -> list[str]:
     return lines
 
 
+def soak_tables() -> list[str]:
+    lines = []
+    for p in sorted(RAW.glob("*/soak/soak_summary.json")):
+        d = json.loads(p.read_text())
+        lines += [
+            f"### {p.parent.parent.name}: full stack (`docker compose up`), {d['duration_s'] / 60:.0f} min",
+            "",
+            "| captions | questions answered / errors | max answer latency s | MemAvailable start / end MB "
+            "| min / max after warm-up MB | slope after warm-up MB/h | swap start / end MB | aborted |",
+            "|---|---|---|---|---|---|---|---|",
+            f"| {d['captions_during_soak']} | {d['answers']} / {d['ask_errors']} | {f(d['answer_latency_s_max'])} | "
+            f"{d['avail_mb_start']} / {d['avail_mb_end']} | {d['avail_mb_min_after_warmup']} / "
+            f"{d['avail_mb_max_after_warmup']} | {f(d['avail_slope_mb_per_h_after_warmup'], 1)} | "
+            f"{d['swap_used_mb_start']} / {d['swap_used_mb_end']} | {d['aborted'] or 'no'} |",
+            "",
+        ]
+    return lines
+
+
 def main() -> None:
     data = load_vlm()
     lines = [
@@ -188,6 +207,12 @@ def main() -> None:
         "## 3. Detector for `count(object)`",
         "",
         *detector_tables(),
+        "## 4. Soak test (memory growth)",
+        "",
+        "`bench/soak.py`: AskCam captions keyframes continuously and answers one question per minute; "
+        "MemAvailable is sampled every 10 s; slope is a least-squares fit after a 5 min warm-up.",
+        "",
+        *soak_tables(),
     ]
     out = ROOT / "results" / "summary.md"
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")

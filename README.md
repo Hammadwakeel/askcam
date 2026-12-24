@@ -105,7 +105,69 @@ Configuration is by `ASKCAM_*` environment variables (see `askcam/config.py`): s
 thresholds, VLM timeout (120 s per request), queue timeout (a second question waits at most 30 s, then gets
 HTTP 503), ports.
 
-<!-- RESULTS -->
+## Results (measured on a Jetson Orin Nano 8 GB)
+
+All numbers below are copied from [`results/summary.md`](results/summary.md), which
+`scripts/make_summary.py` generates from the raw logs in `results/raw/`. Hardware: Jetson Orin Nano 8 GB,
+JetPack 6.0 (L4T R36.3), `nvpmodel` mode **15W**, Ollama 0.40.24 (docker, GPU), unit `dfl-worker2`
+unless stated. A second unit (`dfl-worker3`) reproduced the Qwen3-VL numbers (accuracy identical, image
+TTFT p50 2.46 s vs 2.48 s, decode 26.5 vs 26.1 tok/s).
+
+### VLM comparison (60 VQAv2 questions, one image each)
+
+| Model (Ollama tag, quant) | VQA accuracy | Exact match | TTFT, 1 image p50 / p95 | Decode tok/s mean (min-max) | Peak RAM above idle | Board power idle / active | Licence |
+|---|---|---|---|---|---|---|---|
+| **Qwen3-VL-2B-Instruct** (`qwen3-vl:2b-instruct`, Q4_K_M) | **80.7%** | 73.3% | 2.48 / 2.56 s | 26.1 (15.8-30.9) | 3276 MB | 3.1 / 13.9 W | Apache-2.0 |
+| Gemma 3 4B (`gemma3:4b`, Q4_K_M) | 65.5% | 55.0% | 2.47 / 2.50 s | 14.4 (14.4-14.5) | 4067 MB | 3.2 / 14.6 W | Gemma Terms of Use |
+| moondream2 (`moondream`, Q4_0), shared prompt | 2.0% | 0.0% | 0.80 / 0.82 s | 46.6 (46.4-47.5) | 2108 MB | 3.3 / 14.6 W | Apache-2.0 |
+| moondream2, its plain prompt | 18.7% | 15.0% | 0.79 / 0.80 s | 46.6 (46.3-47.0) | 1811 MB | 3.1 / 14.7 W | Apache-2.0 |
+
+Accuracy by answer type, Qwen3-VL / Gemma 3: yes/no 99.5% / 88.0%, number 70.0% / 63.5%, other 72.5% / 45.0%.
+moondream returned an empty answer for 52 of 60 questions with the shared prompt and 27 of 60 with the bare
+question, so its low score is mostly a format-following failure in this Ollama build, not only weak vision.
+Gemma 3 4B could not run on the second unit, which had another 1.7 GB service resident: the benchmark's
+memory guard stopped it during warm-up (MemAvailable 799 MB).
+
+**Recommendation: Qwen3-VL-2B-Instruct** (the default). It is the most accurate of the three on this set,
+decodes about 1.8x faster than Gemma 3 4B with about 0.8 GB less memory, leaves room for the detector and the
+app on the 8 GB board, and is Apache-2.0. Gemma 3 4B brings no accuracy gain here and has the tightest
+memory margin. moondream2 is the fastest (0.8 s to first token) but did not follow answer-format instructions
+reliably here.
+
+### Agent end to end (AskCam on the Jetson, Qwen3-VL-2B, 21 questions)
+
+| Question type (tool) | Agent latency p50 / p95 | VLM first token p50 |
+|---|---|---|
+| "How many people / cars?" (`count`, YOLOX-tiny on CPU) | 0.11 / 0.15 s | no VLM call |
+| "What is happening right now?", "Is the road blocked?" (`describe_now`) | 4.48 / 5.50 s | 3.26 s |
+| "What happened in the last minute?", "When did we last see a taxi?" (`search_events`) | 4.99 / 6.75 s | 2.30 s |
+| "Take a snapshot" (`snapshot`) | 0.01 / 0.01 s | no VLM call |
+
+Background keyframe captioning ran during the questions: 26 captions, caption latency p50 3.61 s / p95 4.02 s.
+
+<!-- SOAK -->
+
+### Evaluation protocol
+
+* **Data**: 60 questions from the VQAv2 validation split, sampled once with seed 2026 (20 yes/no, 20 number,
+  20 other; one question per image), their COCO val2014 images, plus 2 separate warm-up images
+  (`bench/prepare_vqa.py`, `bench/vqa_eval_60.json`).
+* **Prompt**: `"<question>
+Answer the question using a single word or number."`, greedy decoding (temperature
+  0, seed 0), at most 16 new tokens, `num_ctx` 4096. moondream was also run with the bare question.
+* **Scoring** (`bench/vqa_score.py`, same for every model): first line of the reply; yes/no reduced to that
+  word; official VQA normalisation (lower case, punctuation, number words to digits, articles). *VQA accuracy*
+  is the official metric, the mean over the 10 leave-one-out subsets of min(1, matching humans / 3).
+  *Exact match* compares with the majority answer.
+* **Latency**: time to first token measured on the client (request sent until the first streamed token),
+  so it includes image decode, vision encoder and prefill. Decode tok/s comes from Ollama's counters over
+  10 image captions of up to 128 tokens. Models were warmed up on images outside the eval set.
+* **Memory and power**: `tegrastats` every 200 ms. RAM is the board total (CPU and GPU share the 8 GB),
+  reported as peak minus idle before the model loaded. Power is VDD_IN (whole module), mean over the
+  timed phases.
+* Raw per-request logs, tegrastats logs and stdout are in `results/raw/dfl-worker2/` and
+  `results/raw/dfl-worker3/`.
+
 
 ## Limitations
 
@@ -113,8 +175,14 @@ HTTP 503), ports.
   test Qwen3-VL-2B wrote "the dock was empty again at 10:01:10", while the log says a forklift was moving
   at 10:01:10 and the dock was empty at 10:01:40. AskCam reduces the damage by citing timestamps (so a
   user can check the snapshot), dropping invented citations, answering counts with a detector instead of
-  the VLM, and telling the VLM to say when it cannot tell, but it does not eliminate it. Do not use it for
-  safety-critical decisions without a human check.
+  the VLM, and telling the VLM to say when it cannot tell, but it does not eliminate it. Seen live on the
+  Jetson (logs in `results/raw/dfl-worker2/agent/` and `.../demo/`): "Is the road blocked?" was answered
+  "yes" for a street with traffic moving normally, and also "yes" once while the camera showed the mall
+  (once "cannot tell"); mall captions mentioned "a few vehicles" and the detector reported a "train" there.
+  Do not use it for safety-critical decisions without a human check.
+* **Retrieval.** "When did we last see a taxi?" cited [19:02:18] although a newer caption (19:03:32) also
+  mentions a taxi: search ranks by similarity and keeps the top hits, and the VLM picked from those. A
+  "last/first occurrence" query type would fix this.
 * **Latency.** A question that needs the VLM takes seconds, not milliseconds (see the agent table). The
   board answers one question at a time; background captioning pauses meanwhile, so the event memory has
   gaps during busy periods.

@@ -1,0 +1,89 @@
+{
+ "server": "jetson",
+ "date": "2026-12-24 19:02:33",
+ "n_questions": 21,
+ "health_before": {
+  "ok": true,
+  "frame_time": 1798106411.6559882,
+  "events": 8,
+  "vlm_model": "qwen3-vl:2b-instruct",
+  "embedder": "OllamaEmbedder",
+  "detector": "YOLOX (CPUExecutionProvider)",
+  "source": "camera.mp4",
+  "stats": {
+   "keyframes": 9,
+   "captions": 8,
+   "caption_errors": 0,
+   "last_caption_s": 4.218,
+   "last_detector_s": 0.094,
+   "deferred": 0,
+   "grabber_fps": 25.0,
+   "frames": 1735
+  }
+ },
+ "health_after": {
+  "ok": true,
+  "frame_time": 1798106552.2950623,
+  "events": 26,
+  "vlm_model": "qwen3-vl:2b-instruct",
+  "embedder": "OllamaEmbedder",
+  "detector": "YOLOX (CPUExecutionProvider)",
+  "source": "camera.mp4",
+  "stats": {
+   "keyframes": 26,
+   "captions": 26,
+   "caption_errors": 0,
+   "last_caption_s": 3.752,
+   "last_detector_s": 0.0884,
+   "deferred": 64,
+   "grabber_fps": 25.0,
+   "frames": 5248
+  }
+ },
+ "n_events": 26,
+ "caption_latency_s_p50": 3.613,
+ "caption_latency_s_p95": 4.01675,
+ "by_intent": {
+  "describe": {
+   "n": 6,
+   "latency_s_p50": 4.482159325503744,
+   "latency_s_p95": 5.502450942454743,
+   "vlm_ttft_s_p50": 3.264591802988434,
+   "rtt_s_p50": 4.582547549856827,
+   "tools": [
+    "describe_now"
+   ]
+  },
+  "count": {
+   "n": 6,
+   "latency_s_p50": 0.11241557900211774,
+   "latency_s_p95": 0.15442550924490206,
+   "vlm_ttft_s_p50": null,
+   "rtt_s_p50": 0.12588885007426143,
+   "tools": [
+    "count"
+   ]
+  },
+  "search": {
+   "n": 6,
+   "latency_s_p50": 4.9892397565126885,
+   "latency_s_p95": 6.750167492515175,
+   "vlm_ttft_s_p50": 2.298458750039572,
+   "rtt_s_p50": 5.0044175502844155,
+   "tools": [
+    "search_events"
+   ]
+  },
+  "snapshot": {
+   "n": 3,
+   "latency_s_p50": 0.009133878978900611,
+   "latency_s_p95": 0.010931595729198306,
+   "vlm_ttft_s_p50": null,
+   "rtt_s_p50": 0.1685656001791358,
+   "tools": [
+    "snapshot"
+   ]
+  }
+ },
+ "all_latency_s_mean": 2.5359240236187666
+}

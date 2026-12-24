@@ -35,7 +35,11 @@ services:
         condition: service_healthy
     environment:
       OLLAMA_HOST: http://ollama:11434
-    entrypoint: ["/bin/sh", "-c", "ollama pull ${ASKCAM_VLM_MODEL:-qwen3-vl:2b-instruct} && ollama pull all-minilm"]
+    # pull only what is missing (a registry re-check of a present model can stall on slow links)
+    entrypoint:
+      - /bin/sh
+      - -c
+      - for m in ${ASKCAM_VLM_MODEL:-qwen3-vl:2b-instruct} all-minilm; do ollama show $$m >/dev/null 2>&1 || ollama pull $$m || exit 1; done
     restart: "no"
 
   askcam:
@@ -43,6 +47,7 @@ services:
       context: .
       dockerfile: docker/Dockerfile
     image: askcam:0.1.0
+    user: "${ASKCAM_UID:-1000}:${ASKCAM_GID:-1000}"  # owner of the bind-mounted ./data, ./models, ./media_in
     depends_on:
       models:
         condition: service_completed_successfully
@@ -56,6 +61,7 @@ services:
       - ./models:/app/models
       - ./media_in:/app/media_in
       - ./data:/app/data
+      - /etc/localtime:/etc/localtime:ro  # answers cite local wall-clock time
     ports:
       - "8080:8080"
     restart: unless-stopped

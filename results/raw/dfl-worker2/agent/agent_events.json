@@ -1,0 +1,402 @@
+[
+ {
+  "id": 26,
+  "ts": 1798106544.8146338,
+  "caption": "A bustling multi-level shopping mall with shoppers walking, standing, and moving through the aisles, with a few people on the lower level and a few on the upper level.",
+  "counts": {
+   "person": 9,
+   "train": 1
+  },
+  "snapshot": "20261224-190224-0005060.jpg",
+  "reason": "scene_change",
+  "score": 0.6169,
+  "caption_latency_s": 3.752,
+  "video_pos_s": 37.52,
+  "time": "19:02:24"
+ },
+ {
+  "id": 25,
+  "ts": 1798106538.4537578,
+  "caption": "A city street at dusk with pedestrians crossing, cars stopped at a red light, and a few vehicles on the road, all under the glow of streetlights and traffic signals.",
+  "counts": {
+   "person": 4,
+   "car": 5,
+   "truck": 1,
+   "traffic light": 2
+  },
+  "snapshot": "20261224-190218-0004901.jpg",
+  "reason": "heartbeat",
+  "score": 0.072,
+  "caption_latency_s": 3.638,
+  "video_pos_s": 31.16,
+  "time": "19:02:18"
+ },
+ {
+  "id": 24,
+  "ts": 1798106528.3345914,
+  "caption": "A city street at dusk with pedestrians crossing, cars stopped at traffic lights, and a taxi in motion, all under a security camera's view.",
+  "counts": {
+   "person": 3,
+   "car": 5,
+   "traffic light": 2
+  },
+  "snapshot": "20261224-190208-0004648.jpg",
+  "reason": "heartbeat",
+  "score": 0.0606,
+  "caption_latency_s": 3.562,
+  "video_pos_s": 21.04,
+  "time": "19:02:08"
+ },
+ {
+  "id": 23,
+  "ts": 1798106518.25521,
+  "caption": "A city street at dusk with pedestrians crossing, cars stopped at traffic lights, and a few vehicles on the road, all under a security camera view.",
+  "counts": {
+   "person": 6,
+   "car": 4,
+   "traffic light": 2
+  },
+  "snapshot": "20261224-190158-0004396.jpg",
+  "reason": "heartbeat",
+  "score": 0.0627,
+  "caption_latency_s": 3.562,
+  "video_pos_s": 10.96,
+  "time": "19:01:58"
+ },
+ {
+  "id": 22,
+  "ts": 1798106508.171856,
+  "caption": "A city street at dusk with pedestrians crossing, cars, and a construction barrier, all under traffic lights.",
+  "counts": {
+   "person": 3,
+   "car": 5,
+   "truck": 1,
+   "traffic light": 2
+  },
+  "snapshot": "20261224-190148-0004144.jpg",
+  "reason": "scene_change",
+  "score": 0.6175,
+  "caption_latency_s": 3.113,
+  "video_pos_s": 0.88,
+  "time": "19:01:48"
+ },
+ {
+  "id": 21,
+  "ts": 1798106504.2953963,
+  "caption": "A bustling multi-level shopping mall with shoppers, staff, and a few vehicles, all moving through the spacious, well-lit interior.",
+  "counts": {
+   "person": 6
+  },
+  "snapshot": "20261224-190144-0004048.jpg",
+  "reason": "heartbeat",
+  "score": 0.0812,
+  "caption_latency_s": 3.723,
+  "video_pos_s": 79.48,
+  "time": "19:01:44"
+ },
+ {
+  "id": 20,
+  "ts": 1798106494.1318846,
+  "caption": "A bustling multi-level shopping mall with shoppers, pedestrians, and a few vehicles on the ground floor, all moving through the spacious, well-lit interior.",
+  "counts": {
+   "person": 10
+  },
+  "snapshot": "20261224-190134-0003794.jpg",
+  "reason": "scene_change",
+  "score": 0.1215,
+  "caption_latency_s": 3.439,
+  "video_pos_s": 69.32,
+  "time": "19:01:34"
+ },
+ {
+  "id": 19,
+  "ts": 1798106487.4928782,
+  "caption": "A bustling multi-level shopping mall with shoppers, staff, and a few vehicles, including a moving escalator, all moving through the spacious, well-lit interior.",
+  "counts": {
+   "person": 6,
+   "train": 1
+  },
+  "snapshot": "20261224-190127-0003628.jpg",
+  "reason": "scene_change",
+  "score": 0.1258,
+  "caption_latency_s": 3.714,
+  "video_pos_s": 62.68,
+  "time": "19:01:27"
+ },
+ {
+  "id": 18,
+  "ts": 1798106482.3738458,
+  "caption": "A bustling multi-level shopping mall with shoppers, staff, and a few vehicles, including a moving walkway, all within a modern, well-lit interior.",
+  "counts": {
+   "person": 9
+  },
+  "snapshot": "20261224-190122-0003500.jpg",
+  "reason": "heartbeat",
+  "score": 0.0918,
+  "caption_latency_s": 3.774,
+  "video_pos_s": 57.56,
+  "time": "19:01:22"
+ },
+ {
+  "id": 17,
+  "ts": 1798106472.293907,
+  "caption": "A bustling multi-level shopping mall with shoppers walking, people on escalators, and a few vehicles, all moving through the brightly lit, modern interior.",
+  "counts": {
+   "person": 8
+  },
+  "snapshot": "20261224-190112-0003248.jpg",
+  "reason": "heartbeat",
+  "score": 0.067,
+  "caption_latency_s": 3.562,
+  "video_pos_s": 47.48,
+  "time": "19:01:12"
+ },
+ {
+  "id": 16,
+  "ts": 1798106462.2541873,
+  "caption": "A modern, multi-level shopping mall with numerous shoppers and a few vehicles, including a car and a scooter, moving through the spacious, well-lit interior.",
+  "counts": {
+   "person": 10,
+   "train": 1
+  },
+  "snapshot": "20261224-190102-0002997.jpg",
+  "reason": "scene_change",
+  "score": 0.6119,
+  "caption_latency_s": 3.862,
+  "video_pos_s": 37.44,
+  "time": "19:01:02"
+ },
+ {
+  "id": 15,
+  "ts": 1798106458.5349357,
+  "caption": "A city street at dusk with pedestrians crossing, cars, and a security camera capturing the scene.",
+  "counts": {
+   "person": 7,
+   "car": 5,
+   "traffic light": 2
+  },
+  "snapshot": "20261224-190058-0002904.jpg",
+  "reason": "heartbeat",
+  "score": 0.0517,
+  "caption_latency_s": 3.19,
+  "video_pos_s": 33.72,
+  "time": "19:00:58"
+ },
+ {
+  "id": 14,
+  "ts": 1798106448.3743188,
+  "caption": "A city street at dusk with pedestrians crossing, cars stopped at red lights, and construction barriers on the road.",
+  "counts": {
+   "person": 7,
+   "car": 5,
+   "truck": 1,
+   "traffic light": 3
+  },
+  "snapshot": "20261224-190048-0002650.jpg",
+  "reason": "heartbeat",
+  "score": 0.0579,
+  "caption_latency_s": 3.6,
+  "video_pos_s": 23.56,
+  "time": "19:00:48"
+ },
+ {
+  "id": 13,
+  "ts": 1798106438.3738396,
+  "caption": "A city street at dusk with pedestrians crossing, cars stopped at red lights, and a taxi in motion, all under the glow of streetlights and traffic signals.",
+  "counts": {
+   "person": 2,
+   "car": 5,
+   "truck": 1,
+   "traffic light": 3
+  },
+  "snapshot": "20261224-190038-0002400.jpg",
+  "reason": "heartbeat",
+  "score": 0.0612,
+  "caption_latency_s": 3.626,
+  "video_pos_s": 13.56,
+  "time": "19:00:38"
+ },
+ {
+  "id": 12,
+  "ts": 1798106428.217131,
+  "caption": "A city street at dusk with pedestrians crossing, cars stopped at traffic lights, and a construction barrier, all under the glow of streetlights and a McDonald's sign.",
+  "counts": {
+   "person": 4,
+   "car": 5,
+   "traffic light": 3
+  },
+  "snapshot": "20261224-190028-0002146.jpg",
+  "reason": "scene_change",
+  "score": 0.6123,
+  "caption_latency_s": 4.024,
+  "video_pos_s": 3.4,
+  "time": "19:00:28"
+ },
+ {
+  "id": 11,
+  "ts": 1798106424.4166138,
+  "caption": "A bustling multi-level shopping mall with shoppers, staff, and a few vehicles, including a car and a scooter, moving through the spacious, well-lit interior.",
+  "counts": {
+   "person": 5
+  },
+  "snapshot": "20261224-190024-0002053.jpg",
+  "reason": "heartbeat",
+  "score": 0.1192,
+  "caption_latency_s": 3.676,
+  "video_pos_s": 82.12,
+  "time": "19:00:24"
+ },
+ {
+  "id": 10,
+  "ts": 1798106414.217288,
+  "caption": "A bustling multi-level shopping mall with shoppers, pedestrians, and a few vehicles, including a moving walkway, all moving through the spacious, well-lit interior.",
+  "counts": {
+   "person": 6
+  },
+  "snapshot": "20261224-190014-0001798.jpg",
+  "reason": "scene_change",
+  "score": 0.1214,
+  "caption_latency_s": 3.495,
+  "video_pos_s": 71.92,
+  "time": "19:00:14"
+ },
+ {
+  "id": 9,
+  "ts": 1798106410.5362928,
+  "caption": "A bustling multi-level shopping mall with shoppers, pedestrians, and a few vehicles, all moving through the spacious, well-lit interior.",
+  "counts": {
+   "person": 9,
+   "train": 2
+  },
+  "snapshot": "20261224-190010-0001706.jpg",
+  "reason": "scene_change",
+  "score": 0.1282,
+  "caption_latency_s": 3.489,
+  "video_pos_s": 68.24,
+  "time": "19:00:10"
+ },
+ {
+  "id": 8,
+  "ts": 1798106405.0160205,
+  "caption": "A modern, multi-level shopping mall with numerous shoppers and a few vehicles, including a small car, moving through the spacious, well-lit interior.",
+  "counts": {
+   "person": 5,
+   "train": 1
+  },
+  "snapshot": "20261224-190005-0001568.jpg",
+  "reason": "scene_change",
+  "score": 0.1237,
+  "caption_latency_s": 4.218,
+  "video_pos_s": 62.72,
+  "time": "19:00:05"
+ },
+ {
+  "id": 7,
+  "ts": 1798106400.0576825,
+  "caption": "A bustling multi-level shopping mall with shoppers, staff, and a few vehicles, all moving through the spacious, well-lit interior.",
+  "counts": {
+   "person": 8
+  },
+  "snapshot": "20261224-190000-0001444.jpg",
+  "reason": "heartbeat",
+  "score": 0.0923,
+  "caption_latency_s": 3.995,
+  "video_pos_s": 57.76,
+  "time": "19:00:00"
+ },
+ {
+  "id": 6,
+  "ts": 1798106389.8575351,
+  "caption": "A bustling multi-level shopping mall with shoppers walking, browsing, and using escalators, while security cameras monitor the area for safety.",
+  "counts": {
+   "person": 8
+  },
+  "snapshot": "20261224-185949-0001189.jpg",
+  "reason": "heartbeat",
+  "score": 0.0638,
+  "caption_latency_s": 3.457,
+  "video_pos_s": 47.56,
+  "time": "18:59:49"
+ },
+ {
+  "id": 5,
+  "ts": 1798106379.7765548,
+  "caption": "A bustling multi-level shopping mall with shoppers, pedestrians, and a few vehicles, all moving through the spacious, modern interior.",
+  "counts": {
+   "person": 10,
+   "train": 1
+  },
+  "snapshot": "20261224-185939-0000937.jpg",
+  "reason": "scene_change",
+  "score": 0.6219,
+  "caption_latency_s": 3.556,
+  "video_pos_s": 37.48,
+  "time": "18:59:39"
+ },
+ {
+  "id": 4,
+  "ts": 1798106372.6576269,
+  "caption": "A city street at dusk with pedestrians crossing, cars stopped at a red light, and a security camera capturing the scene.",
+  "counts": {
+   "person": 8,
+   "car": 5,
+   "truck": 1,
+   "traffic light": 2
+  },
+  "snapshot": "20261224-185932-0000759.jpg",
+  "reason": "heartbeat",
+  "score": 0.0687,
+  "caption_latency_s": 3.365,
+  "video_pos_s": 30.36,
+  "time": "18:59:32"
+ },
+ {
+  "id": 3,
+  "ts": 1798106362.495457,
+  "caption": "A city street at dusk with pedestrians crossing, cars stopped at traffic lights, and a few people walking near a McDonald's, all under the glow of streetlights and traffic signals.",
+  "counts": {
+   "person": 5,
+   "car": 4,
+   "traffic light": 2
+  },
+  "snapshot": "20261224-185922-0000505.jpg",
+  "reason": "heartbeat",
+  "score": 0.059,
+  "caption_latency_s": 3.788,
+  "video_pos_s": 20.2,
+  "time": "18:59:22"
+ },
+ {
+  "id": 2,
+  "ts": 1798106352.368536,
+  "caption": "A city street at dusk with pedestrians crossing, cars stopped at traffic lights, and a few vehicles on the road, all under the glow of streetlights and traffic signals.",
+  "counts": {
+   "person": 8,
+   "car": 4,
+   "traffic light": 2
+  },
+  "snapshot": "20261224-185912-0000252.jpg",
+  "reason": "heartbeat",
+  "score": 0.0691,
+  "caption_latency_s": 3.771,
+  "video_pos_s": 10.08,
+  "time": "18:59:12"
+ },
+ {
+  "id": 1,
+  "ts": 1798106342.3177073,
+  "caption": "A city street at dusk with pedestrians crossing, cars, and a security camera capturing the scene.",
+  "counts": {
+   "person": 3,
+   "car": 5,
+   "truck": 1,
+   "traffic light": 2
+  },
+  "snapshot": "20261224-185902-0000002.jpg",
+  "reason": "first",
+  "score": 1.0,
+  "caption_latency_s": 3.413,
+  "video_pos_s": 0.08,
+  "time": "18:59:02"
+ }
+]

@@ -38,5 +38,20 @@ Protocol: `bench/bench_vlm.py`. 60 VQAv2 val questions (`bench/vqa_eval_60.json`
 
 ## 2. Agent end to end (AskCam running on the Jetson)
 
+### dfl-worker2/agent (VLM qwen3-vl:2b-instruct, detector YOLOX (CPUExecutionProvider), 21 questions, 2026-12-24 19:02:33)
+
+Background captioning: 26 keyframe captions, caption latency p50 3.61 s / p95 4.02 s.
+
+| intent | tools | n | agent latency p50 / p95 s | VLM TTFT p50 s | HTTP round trip p50 s |
+|---|---|---|---|---|---|
+| describe | describe_now | 6 | 4.48 / 5.50 | 3.26 | 4.58 |
+| count | count | 6 | 0.11 / 0.15 | n/a | 0.13 |
+| search | search_events | 6 | 4.99 / 6.75 | 2.30 | 5.00 |
+| snapshot | snapshot | 3 | 0.01 / 0.01 | n/a | 0.17 |
+
 ## 3. Detector for `count(object)`
+
+## 4. Soak test (memory growth)
+
+`bench/soak.py`: AskCam captions keyframes continuously and answers one question per minute; MemAvailable is sampled every 10 s; slope is a least-squares fit after a 5 min warm-up.
 
