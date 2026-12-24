@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/hammad/portfolio/askcam/bench/bench_vlm.py", line 337, in <module>
+    "peak_ram_mb": peak_ram,
+  File "/home/hammad/portfolio/askcam/bench/bench_vlm.py", line 259, in main
+    load_wall = time.perf_counter() - t0
+  File "/home/hammad/portfolio/askcam/bench/bench_vlm.py", line 193, in guard
+    
+__main__.MemoryGuardError: MemAvailable 799 MB < 800 MB

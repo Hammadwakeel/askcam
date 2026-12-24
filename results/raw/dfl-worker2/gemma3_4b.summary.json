@@ -1,0 +1,58 @@
+{
+ "model": "gemma3:4b",
+ "host": "dfl-worker2",
+ "ollama_version": "0.40.24",
+ "nvpmodel": [
+  "NV Power Mode: 15W",
+  "0"
+ ],
+ "date": "2026-12-19 13:24:29",
+ "n_vqa": 60,
+ "load_wall_s": 51.17,
+ "ollama_ps": [
+  {
+   "name": "gemma3:4b",
+   "size": 2876191538,
+   "size_vram": 2876191538,
+   "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "gemma3",
+    "families": [
+     "gemma3",
+     "clip"
+    ],
+    "parameter_size": "3.9B",
+    "quantization_level": "Q4_K_M"
+   }
+  }
+ ],
+ "vqa_acc": 0.655,
+ "vqa_acc_by_type": {
+  "yes/no": 0.88,
+  "number": 0.635,
+  "other": 0.45
+ },
+ "exact_match": 0.55,
+ "ttft_image_p50_s": 2.465804478999985,
+ "ttft_image_p95_s": 2.498563869350062,
+ "vqa_total_p50_s": 2.527493048999986,
+ "prompt_tokens_image_median": 298.0,
+ "caption_decode_tps_mean": 14.448027438358075,
+ "caption_gen_tokens_mean": 128,
+ "caption_ttft_p50_s": 2.438936404499941,
+ "caption_total_p50_s": 11.297090020000041,
+ "text_ttft_p50_s": 0.3909876269999586,
+ "text_decode_tps_mean": 14.501873706970361,
+ "idle_ram_mb": 1511.0,
+ "peak_ram_mb": 5578,
+ "peak_ram_delta_mb": 4067.0,
+ "ram_total_mb": 7620,
+ "idle_power_mw": 3241.0789473684213,
+ "active_power_mw_mean": 14646.451863354037,
+ "active_power_mw_max": 14917,
+ "gpu_util_pct_mean": 94.0916149068323,
+ "tegrastats_samples": 1699,
+ "text_example": "In the last two minutes, a white delivery truck arrived at the loading dock at [10:00:31] and two workers began unloading boxes from it at [10:00:52]. Subsequently, a forklift was used to move a pallet into the warehouse at [10:01:10], and the dock was empty again with boxes stacked by the door at [10:01:40].",
+ "caption_example": "Here's a detailed description of the image:\n\n**Overall Impression:**\n\nThe image is a close-up shot of a casual, somewhat messy, meal presented on a piece of brown paper. It\u2019s a classic American comfort food combination.\n\n**Main Components:**\n\n* **Hot Dog:** A single hot dog is prominently featured, nestled in a soft, white bun. The bun is slightly toasted and has a light golden hue. It's generously covered in finely chopped white onions and a vibrant red ketchup. The hot dog itself appears to be a standard beef hot dog.\n* **Tater Tots:** A generous pile"
+}

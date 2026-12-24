@@ -1,0 +1,58 @@
+{
+ "model": "moondream",
+ "host": "dfl-worker2",
+ "ollama_version": "0.40.24",
+ "nvpmodel": [
+  "NV Power Mode: 15W",
+  "0"
+ ],
+ "date": "2026-12-19 13:18:35",
+ "n_vqa": 60,
+ "load_wall_s": 23.4,
+ "ollama_ps": [
+  {
+   "name": "moondream:latest",
+   "size": 1238515055,
+   "size_vram": 1238515055,
+   "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "phi2",
+    "families": [
+     "phi2",
+     "clip"
+    ],
+    "parameter_size": "1B",
+    "quantization_level": "Q4_0"
+   }
+  }
+ ],
+ "vqa_acc": 0.02,
+ "vqa_acc_by_type": {
+  "yes/no": 0.0,
+  "number": 0.0,
+  "other": 0.06
+ },
+ "exact_match": 0.0,
+ "ttft_image_p50_s": 0.7998863614999436,
+ "ttft_image_p95_s": 0.8195097146500189,
+ "vqa_total_p50_s": 0.7984514509998917,
+ "prompt_tokens_image_median": 754.0,
+ "caption_decode_tps_mean": 46.63513858337495,
+ "caption_gen_tokens_mean": 102,
+ "caption_ttft_p50_s": 0.7977454634999503,
+ "caption_total_p50_s": 2.958984472999987,
+ "text_ttft_p50_s": 0.03459804899989649,
+ "text_decode_tps_mean": 55.72397887433866,
+ "idle_ram_mb": 1506.5,
+ "peak_ram_mb": 3614,
+ "peak_ram_delta_mb": 2107.5,
+ "ram_total_mb": 7620,
+ "idle_power_mw": 3264.315789473684,
+ "active_power_mw_mean": 14637.496062992126,
+ "active_power_mw_max": 15074,
+ "gpu_util_pct_mean": 88.09186351706036,
+ "tegrastats_samples": 554,
+ "text_example": "[10:01:10] A forklift carries a pallet into the warehouse. (1 person)",
+ "caption_example": "The image shows a hot dog nestled in a bun, topped with diced onions and a slice of tomato. The hot dog is placed in a brown paper basket, which is filled with golden brown tater tots. A small amount of ketchup is drizzled over the tater tots. The basket is placed on a wooden table, and a red cup is visible in the background."
+}

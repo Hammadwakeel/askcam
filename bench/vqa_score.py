@@ -9,6 +9,8 @@ Rules, applied identically to every model:
 3. ``vqa_acc``: official VQA accuracy, the mean over the 10 leave-one-out subsets of
    min(1, #matching humans among the other 9 / 3).
 4. ``exact``: 1 if the normalised prediction equals the normalised majority answer, else 0.
+5. ``contains``: 1 if the normalised majority answer appears as whole words in the prediction.
+
 """
 
 from __future__ import annotations
@@ -83,3 +85,16 @@ def vqa_accuracy(pred: str, answers: list[str]) -> float:
 
 def exact_match(pred: str, majority: str) -> float:
     return float(normalize(clean_prediction(pred)) == normalize(majority))
+
+
+def contains_match(pred: str, majority: str) -> float:
+    """Lenient rule (same for every model): the normalised majority answer appears as whole words in the
+    normalised first line of the prediction ("There are 2 zebras." matches "2"). Yes/no answers still
+    use the first word only, so "no, ... yes ..." cannot match both."""
+    p = normalize(clean_prediction(pred))
+    m = normalize(majority)
+    if not m:
+        return 0.0
+    if m in {"yes", "no"}:
+        return float(p.split()[:1] == [m])
+    return float(f" {m} " in f" {p} ")

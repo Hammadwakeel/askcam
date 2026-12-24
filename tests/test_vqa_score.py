@@ -31,3 +31,13 @@ def test_exact_match():
     assert exact_match("Yes.", "yes") == 1.0
     assert exact_match("a cow", "cow") == 1.0
     assert exact_match("horse", "cow") == 0.0
+
+
+def test_contains_match():
+    from vqa_score import contains_match
+
+    assert contains_match("There are two zebras.", "2") == 1.0
+    assert contains_match("A brown cow standing.", "cow") == 1.0
+    assert contains_match("No, it is not.", "no") == 1.0
+    assert contains_match("Maybe, but no.", "no") == 0.0
+    assert contains_match("cows", "cow") == 0.0

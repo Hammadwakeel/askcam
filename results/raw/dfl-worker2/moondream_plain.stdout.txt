@@ -1,0 +1,119 @@
+[1/60] 'Are these ingredients for a healthy salad?' -> 'no' (gt 'no') acc=1.00 ttft=0.7819934070000727
+[2/60] 'Are there clouds in the sky?' -> 'no' (gt 'no') acc=1.00 ttft=0.7984525220001615
+[3/60] 'Are they in the desert?' -> 'no' (gt 'yes') acc=1.00 ttft=0.7942391809999663
+[4/60] 'Are they on a date?' -> 'yes' (gt 'no') acc=0.90 ttft=0.7933583869998984
+[5/60] 'Is the man being lazy?' -> 'The image shows a man sitting in a chair in a living room, holding' (gt 'yes') acc=0.00 ttft=0.7851392090001355
+[6/60] 'Is this a private kitchen?' -> 'no' (gt 'no') acc=1.00 ttft=0.7940326349998941
+[7/60] 'Are the trees bigger than the mountains?' -> 'no' (gt 'no') acc=1.00 ttft=0.7913444780001555
+[8/60] 'Are the zebras eating?' -> 'no' (gt 'no') acc=1.00 ttft=0.7947217900000396
+[9/60] 'Could the animal possibly be an ewe?' -> 'yes' (gt 'yes') acc=1.00 ttft=0.7914108610000312
+[10/60] 'Are the stands crowded?' -> 'yes' (gt 'yes') acc=1.00 ttft=0.7820284790000187
+[11/60] 'Is it windy?' -> '' (gt 'yes') acc=0.00 ttft=None
+[12/60] 'Has someone removed part of this pizza?' -> 'yes' (gt 'no') acc=0.30 ttft=0.7980616269999246
+[13/60] 'Is the cat in front of a window?' -> '' (gt 'yes') acc=0.00 ttft=None
+[14/60] 'Are any people visible?' -> '' (gt 'yes') acc=0.00 ttft=None
+[15/60] 'Has this image been spliced together?' -> '' (gt 'yes') acc=0.00 ttft=None
+[16/60] 'Is the person falling off the surfboard?' -> 'no' (gt 'no') acc=1.00 ttft=0.7887180210000224
+[17/60] 'Is this a guy?' -> '' (gt 'yes') acc=0.00 ttft=None
+[18/60] 'Are there two women walking past the store?' -> '' (gt 'yes') acc=0.00 ttft=None
+[19/60] 'Is a torch lite?' -> '' (gt 'yes') acc=0.00 ttft=None
+[20/60] 'Is that a theater on the left?' -> 'yes' (gt 'yes') acc=1.00 ttft=0.788229205000107
+[21/60] 'How many fence rows are seen?' -> '' (gt '2') acc=0.00 ttft=None
+[22/60] 'How many shelves are there?' -> 'There are three shelves in the open refrigerator' (gt '4') acc=0.00 ttft=0.7932568300000185
+[23/60] 'How many animals are in view?' -> '' (gt '3') acc=0.00 ttft=None
+[24/60] 'Are there one or two men in the picture?' -> '' (gt '1') acc=0.00 ttft=None
+[25/60] 'How many different color controllers are there?' -> 'There are two different color controllers in the image' (gt '1') acc=0.00 ttft=0.7808258950001346
+[26/60] 'How many stories is this house?' -> '' (gt '2') acc=0.00 ttft=None
+[27/60] 'How many chairs are shown?' -> '' (gt '3') acc=0.00 ttft=None
+[28/60] 'How deep is the water?' -> '' (gt 'very') acc=0.00 ttft=None
+[29/60] 'How many sheeps we can see in this picture?' -> 'There are four sheep visible in the image' (gt '3') acc=0.00 ttft=0.7977916920001462
+[30/60] 'How many snowboarders are standing up in this pict' -> '' (gt '1') acc=0.00 ttft=None
+[31/60] 'How many monitors are pictures?' -> '' (gt '2') acc=0.00 ttft=None
+[32/60] 'How many noses can be seen?' -> '' (gt '1') acc=0.00 ttft=None
+[33/60] 'How many tracks are here?' -> 'There are two tracks in the image, with a train traveling on one of' (gt '2') acc=0.00 ttft=0.7835359729999709
+[34/60] 'How many busses are on the street?' -> '' (gt '7') acc=0.00 ttft=None
+[35/60] 'How many people are standing on the ground?' -> '' (gt '5') acc=0.00 ttft=None
+[36/60] "What number is on the batter's shirt?" -> 'ik 15' (gt '15') acc=0.00 ttft=0.7936707359999673
+[37/60] 'How many apple trees are in the picture?' -> '' (gt '0') acc=0.00 ttft=None
+[38/60] 'How many kids are wearing hats?' -> '' (gt '0') acc=0.00 ttft=None
+[39/60] 'How many tines are on the fork?' -> 'There are four tines on the fork' (gt '4') acc=0.00 ttft=0.7823918389999562
+[40/60] 'What is the number of the first skier?' -> 'ix' (gt '127') acc=0.00 ttft=0.7873446450000756
+[41/60] 'Is this a baby elephant or an adult elephant?' -> 'This is an adult elephant' (gt 'adult') acc=0.00 ttft=0.7918490029999248
+[42/60] 'What is spread on the bread?' -> 'Butter is spread on the bread' (gt 'butter') acc=0.00 ttft=0.7876135309998062
+[43/60] 'What objects are on the floor?' -> 'urns are on the floor' (gt 'bricks') acc=0.00 ttft=0.7923453079999945
+[44/60] 'What are the tables for?' -> 'The tables are set up for outdoor dining, providing a comfortable and pleasant atmosphere' (gt 'eating') acc=0.00 ttft=0.8059359310000218
+[45/60] 'What airport is this taken at?' -> 'The image shows a large white airplane on the runway at an airport. The' (gt 'singapore') acc=0.00 ttft=0.781557876000079
+[46/60] 'What is making the light?' -> 'The bright light is making the sun appear to be behind the airplanes. The' (gt 'sun') acc=0.00 ttft=0.7772602520001328
+[47/60] 'What season of the year is represented in this pho' -> '' (gt 'winter') acc=0.00 ttft=None
+[48/60] 'What language is on the sign next to the train?' -> '' (gt 'japanese') acc=0.00 ttft=None
+[49/60] 'What kind of animal is this?' -> 'This is a cow' (gt 'cow') acc=0.00 ttft=0.7874371880000126
+[50/60] 'What type of train is this?' -> 'urn' (gt 'electric') acc=0.00 ttft=0.7945254460000797
+[51/60] 'What color are the goggles?' -> '' (gt 'red') acc=0.00 ttft=None
+[52/60] 'What are the cows doing?' -> 'The cows are standing in a line, waiting to be fed. They are' (gt 'standing') acc=0.00 ttft=0.8036743539998952
+[53/60] 'What is outside the window?' -> 'There is a tree outside the window in the bathroom' (gt 'trees') acc=0.00 ttft=0.778675529000111
+[54/60] "What is in the person's hand?" -> 'The person is holding a tennis racquet in their hand' (gt 'tennis racket') acc=0.00 ttft=0.7890138200000365
+[55/60] 'What room is this?' -> 'urn' (gt 'kitchen') acc=0.00 ttft=0.7830427379999492
+[56/60] "What color are the young men's socks?" -> '' (gt 'white') acc=0.00 ttft=None
+[57/60] 'What is in the sky?' -> '' (gt 'plane') acc=0.00 ttft=None
+[58/60] 'What is he looking at?' -> 'The image shows a young child sitting in a bathtub, holding a tooth' (gt 'toothbrush') acc=0.00 ttft=0.789549518000058
+[59/60] 'Where is the man?' -> '' (gt 'in air') acc=0.00 ttft=None
+[60/60] 'What is in the water?' -> '' (gt 'surfer') acc=0.00 ttft=None
+{
+ "model": "moondream",
+ "prompt_style": "plain",
+ "host": "dfl-worker2",
+ "ollama_version": "0.40.24",
+ "nvpmodel": [
+  "NV Power Mode: 15W",
+  "0"
+ ],
+ "date": "2026-12-19 13:27:55",
+ "n_vqa": 60,
+ "load_wall_s": 24.86,
+ "ollama_ps": [
+  {
+   "name": "moondream:latest",
+   "size": 1238515055,
+   "size_vram": 1238515055,
+   "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "phi2",
+    "families": [
+     "phi2",
+     "clip"
+    ],
+    "parameter_size": "1B",
+    "quantization_level": "Q4_0"
+   }
+  }
+ ],
+ "vqa_acc": 0.1867,
+ "vqa_acc_by_type": {
+  "yes/no": 0.56,
+  "number": 0.0,
+  "other": 0.0
+ },
+ "exact_match": 0.15,
+ "contains_match": 0.2833,
+ "empty_answers": 27,
+ "ttft_image_p50_s": 0.789549518000058,
+ "ttft_image_p95_s": 0.800541254800055,
+ "vqa_total_p50_s": 0.8254311785000255,
+ "prompt_tokens_image_median": 743.0,
+ "caption_decode_tps_mean": 46.62989635147718,
+ "caption_gen_tokens_mean": 102,
+ "caption_ttft_p50_s": 0.7899123304999875,
+ "caption_total_p50_s": 2.941718117999926,
+ "text_ttft_p50_s": 0.03487091300007705,
+ "text_decode_tps_mean": 56.101468389363795,
+ "idle_ram_mb": 1499.0,
+ "peak_ram_mb": 3310,
+ "peak_ram_delta_mb": 1811.0,
+ "ram_total_mb": 7620,
+ "idle_power_mw": 3134.2894736842104,
+ "active_power_mw_mean": 14652.25845410628,
+ "active_power_mw_max": 14917,
+ "gpu_util_pct_mean": 88.3840579710145,
+ "tegrastats_samples": 593
+}

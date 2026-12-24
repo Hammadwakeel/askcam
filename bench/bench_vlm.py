@@ -26,6 +26,7 @@ mean VDD_IN over the vqa+caption phases.
 from __future__ import annotations
 
 import argparse
+import atexit
 import base64
 import json
 import re
@@ -39,9 +40,11 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from vqa_score import clean_prediction, exact_match, vqa_accuracy  # noqa: E402
+from vqa_score import clean_prediction, contains_match, exact_match, vqa_accuracy  # noqa: E402
 
 VQA_PROMPT = "{question}\nAnswer the question using a single word or number."
+# "plain" = the bare question (moondream's documented format; it returns an empty answer for VQA_PROMPT)
+PROMPTS = {"instruct": VQA_PROMPT, "plain": "{question}"}
 CAPTION_PROMPT = "Describe this image in detail."
 TEXT_PROMPT = (
     "You are AskCam, a camera assistant. Below is a log of what the camera saw, one line per keyframe, "
@@ -77,6 +80,7 @@ class Tegrastats:
         )
         self.thread = threading.Thread(target=self._read, daemon=True)
         self.thread.start()
+        atexit.register(self.stop)  # the child process would outlive an aborted run otherwise
 
     def _read(self):
         for line in self.proc.stdout:
@@ -93,9 +97,10 @@ class Tegrastats:
                 self.log.write(f"{s['t']:.3f} {self.phase} {line}")
 
     def stop(self):
-        self.proc.terminate()
-        self.proc.wait(timeout=5)
-        if self.log:
+        if self.proc.poll() is None:
+            self.proc.terminate()
+            self.proc.wait(timeout=5)
+        if self.log and not self.log.closed:
             self.log.close()
 
     def stat(self, phases, key, fn):
@@ -216,12 +221,25 @@ def main() -> None:
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--caption-n", type=int, default=10)
     ap.add_argument("--min-avail-mb", type=int, default=800)
+    ap.add_argument("--prompt-style", choices=sorted(PROMPTS), default="instruct")
     args = ap.parse_args()
+    try:
+        run(args)
+    finally:  # never leave a model resident on a shared board, also after a guard abort or error
+        try:
+            post(f"{args.url}/api/generate", {"model": args.model, "keep_alive": 0})
+        except Exception as e:  # noqa: BLE001
+            print(f"unload failed: {e}", file=sys.stderr)
 
+
+def run(args) -> None:
     host = socket.gethostname()
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    tag = args.model.replace(":", "_").replace("/", "_")
+    tag = args.model.replace(":", "_").replace("/", "_") + (
+        "" if args.prompt_style == "instruct" else f"_{args.prompt_style}"
+    )
+    vqa_prompt = PROMPTS[args.prompt_style]
     spec = json.loads(Path(args.eval).read_text())
     items = spec["items"]
     warm = spec["warmup"]
@@ -255,18 +273,19 @@ def main() -> None:
 
     ts.phase = "warmup"
     for it in warm:  # images outside the eval set, so the prompt cache cannot help timed requests
-        chat_stream(args.url, args.model, VQA_PROMPT.format(question=it["question"]), img[it["image_id"]], 16)
+        chat_stream(args.url, args.model, vqa_prompt.format(question=it["question"]), img[it["image_id"]], 16)
 
     ts.phase = "vqa"
     vqa = []
     for i, it in enumerate(items):
         guard(args.min_avail_mb)
         r = chat_stream(
-            args.url, args.model, VQA_PROMPT.format(question=it["question"]), img[it["image_id"]], 16
+            args.url, args.model, vqa_prompt.format(question=it["question"]), img[it["image_id"]], 16
         )
         r["pred"] = clean_prediction(r["text"])
         r["vqa_acc"] = vqa_accuracy(r["text"], it["answers"])
         r["exact"] = exact_match(r["text"], it["majority_answer"])
+        r["contains"] = contains_match(r["text"], it["majority_answer"])
         keys = ("question_id", "answer_type", "question", "majority_answer")
         vqa.append(log_row("vqa", {k: it[k] for k in keys}, r))
         print(
@@ -292,7 +311,6 @@ def main() -> None:
     time.sleep(1)
     ts.stop()
     rows.close()
-    post(f"{args.url}/api/generate", {"model": args.model, "keep_alive": 0})
 
     idle_ram = ts.stat({"idle"}, "ram_mb", statistics.median)
     peak_ram = ts.stat({"load", "warmup", "vqa", "caption", "text"}, "ram_mb", max)
@@ -303,6 +321,7 @@ def main() -> None:
 
     summary = {
         "model": args.model,
+        "prompt_style": args.prompt_style,
         "host": host,
         "ollama_version": version,
         "nvpmodel": nvp,
@@ -313,6 +332,8 @@ def main() -> None:
         "vqa_acc": round(statistics.mean(x["vqa_acc"] for x in vqa), 4),
         "vqa_acc_by_type": {t: by_type(t) for t in ("yes/no", "number", "other")},
         "exact_match": round(statistics.mean(x["exact"] for x in vqa), 4),
+        "contains_match": round(statistics.mean(x["contains"] for x in vqa), 4),
+        "empty_answers": sum(1 for x in vqa if not x["text"].strip()),
         "ttft_image_p50_s": pct([x["ttft_s"] for x in vqa], 0.5),
         "ttft_image_p95_s": pct([x["ttft_s"] for x in vqa], 0.95),
         "vqa_total_p50_s": pct([x["total_s"] for x in vqa], 0.5),

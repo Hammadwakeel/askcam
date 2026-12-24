@@ -1,0 +1,4 @@
+qwen3-vl:2b-instruct rc=0
+moondream rc=0
+gemma3:4b rc=1
+moondream plain rc=0

@@ -1,0 +1,58 @@
+{
+ "model": "qwen3-vl:2b-instruct",
+ "host": "dfl-worker2",
+ "ollama_version": "0.40.24",
+ "nvpmodel": [
+  "NV Power Mode: 15W",
+  "0"
+ ],
+ "date": "2026-12-19 13:16:37",
+ "n_vqa": 60,
+ "load_wall_s": 19.65,
+ "ollama_ps": [
+  {
+   "name": "qwen3-vl:2b-instruct",
+   "size": 2026729634,
+   "size_vram": 2026729634,
+   "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen3vl",
+    "families": [
+     "qwen3vl",
+     "clip"
+    ],
+    "parameter_size": "1.7B",
+    "quantization_level": "Q4_K_M"
+   }
+  }
+ ],
+ "vqa_acc": 0.8067,
+ "vqa_acc_by_type": {
+  "yes/no": 0.995,
+  "number": 0.7,
+  "other": 0.725
+ },
+ "exact_match": 0.7333,
+ "ttft_image_p50_s": 2.4802117804998716,
+ "ttft_image_p95_s": 2.564514608700017,
+ "vqa_total_p50_s": 2.5208511769999404,
+ "prompt_tokens_image_median": 1083.5,
+ "caption_decode_tps_mean": 26.13210368498422,
+ "caption_gen_tokens_mean": 128,
+ "caption_ttft_p50_s": 2.5447388545001104,
+ "caption_total_p50_s": 7.103007155499995,
+ "text_ttft_p50_s": 0.039872279000064736,
+ "text_decode_tps_mean": 31.01255058801288,
+ "idle_ram_mb": 1510.0,
+ "peak_ram_mb": 4786,
+ "peak_ram_delta_mb": 3276.0,
+ "ram_total_mb": 7620,
+ "idle_power_mw": 3085.0526315789475,
+ "active_power_mw_mean": 13887.40414041404,
+ "active_power_mw_max": 15059,
+ "gpu_util_pct_mean": 88.14491449144914,
+ "tegrastats_samples": 1310,
+ "text_example": "In the last two minutes, the loading dock was empty again after the forklift carried the pallet into the warehouse. The white delivery truck had backed up to the dock at 10:00:31, and two workers unloaded boxes from the truck onto a pallet at 10:00:52. The dock was empty again at 10:01:10, and the boxes were stacked by the door.",
+ "caption_example": "This is a detailed, close-up photograph of a classic hot dog meal served in a paper basket. The image captures the food in a warm, inviting manner, with the focus on the textures and colors of the meal.\n\nThe main components of the meal are:\n- A hot dog in a long, light-brown bun. The hot dog is topped with a generous amount of chopped white onions, a creamy yellow sauce (likely mayonnaise or a similar condiment), and a red sauce (ketchup). The sausage itself appears to be a light brown color.\n- A generous serving of golden-brown, crispy tater tots,"
+}
