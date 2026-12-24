@@ -51,7 +51,20 @@ Background captioning: 26 keyframe captions, caption latency p50 3.61 s / p95 4.
 
 ## 3. Detector for `count(object)`
 
+### dfl-worker2: aarch64 CPU, ONNX Runtime, 1280x720 frames of the demo feed (letterboxed), pre+post-processing included
+
+| model | input | provider | latency p50 / p95 ms | frames |
+|---|---|---|---|---|
+| yolox_tiny.onnx | 416x416 | CPUExecutionProvider | 74.8 / 81.1 | 100 |
+| yolox_s.onnx | 640x640 | CPUExecutionProvider | 272.7 / 305.6 | 100 |
+
 ## 4. Soak test (memory growth)
 
 `bench/soak.py`: AskCam captions keyframes continuously and answers one question per minute; MemAvailable is sampled every 10 s; slope is a least-squares fit after a 5 min warm-up.
+
+### dfl-worker2: full stack (`docker compose up`), 60 min
+
+| captions | questions answered / errors | max answer latency s | MemAvailable start / end MB | min / max after warm-up MB | slope after warm-up MB/h | swap start / end MB | aborted |
+|---|---|---|---|---|---|---|---|
+| 473 | 52 / 0 | 6.47 | 2318 / 2226 | 2182 / 2290 | -15.0 | 40 / 47 | no |
 

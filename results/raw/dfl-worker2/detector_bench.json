@@ -1,0 +1,23 @@
+{
+ "note": "aarch64 CPU, ONNX Runtime, 1280x720 frames of the demo feed (letterboxed), pre+post-processing included",
+ "results": [
+  {
+   "model": "yolox_tiny.onnx",
+   "input": "416x416",
+   "provider": "CPUExecutionProvider",
+   "n": 100,
+   "p50_ms": 74.80527597363107,
+   "p95_ms": 81.07918110326862,
+   "mean_persons_per_frame": 6.8
+  },
+  {
+   "model": "yolox_s.onnx",
+   "input": "640x640",
+   "provider": "CPUExecutionProvider",
+   "n": 100,
+   "p50_ms": 272.695304476656,
+   "p95_ms": 305.5660482845269,
+   "mean_persons_per_frame": 12.11
+  }
+ ]
+}

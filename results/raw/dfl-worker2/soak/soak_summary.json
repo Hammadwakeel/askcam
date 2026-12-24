@@ -1,0 +1,18 @@
+{
+ "duration_s": 3593.0,
+ "aborted": null,
+ "samples": 360,
+ "captions_during_soak": 473,
+ "caption_errors_end": 0,
+ "answers": 52,
+ "ask_errors": 0,
+ "answer_latency_s_max": 6.47479004599154,
+ "avail_mb_start": 2318,
+ "avail_mb_end": 2226,
+ "avail_mb_min_after_warmup": 2182,
+ "avail_mb_max_after_warmup": 2290,
+ "avail_slope_mb_per_h_after_warmup": -14.979216152240294,
+ "swap_used_mb_start": 40,
+ "swap_used_mb_end": 47,
+ "warmup_s": 300
+}

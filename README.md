@@ -145,7 +145,16 @@ reliably here.
 
 Background keyframe captioning ran during the questions: 26 captions, caption latency p50 3.61 s / p95 4.02 s.
 
-<!-- SOAK -->
+`count` runs YOLOX-tiny (416x416) on the Jetson CPU with ONNX Runtime: 74.8 ms p50 / 81.1 ms p95 per
+720p frame including pre/post-processing (YOLOX-s at 640x640: 272.7 / 305.6 ms; 100 frames each).
+
+### Soak test: 1 hour, full stack
+
+`docker compose up` on the Jetson for 60 min. The app captioned 473 keyframes and answered 52 questions
+(one per minute, all four tools) with 0 errors; slowest answer 6.47 s. MemAvailable went from 2318 MB to
+2226 MB and stayed between 2182 and 2290 MB after a 5 min warm-up (least-squares slope -15.0 MB/h). Swap
+went from 40 to 47 MB. That is flat, compared with the roughly 130 MB lost per image request before the
+`LLAMA_ARG_CACHE_RAM=0` fix (see Limitations). Log: `results/raw/dfl-worker2/soak/`.
 
 ### Evaluation protocol
 

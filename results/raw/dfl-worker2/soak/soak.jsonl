@@ -1,0 +1,413 @@
+{"t": 0.0, "avail_mb": 2318, "swap_used_mb": 40, "events": 48, "captions": 48, "caption_errors": 0, "answers": 0}
+{"t": 10.0, "avail_mb": 2255, "swap_used_mb": 41, "events": 49, "captions": 49, "caption_errors": 0, "answers": 0}
+{"t": 20.0, "avail_mb": 2319, "swap_used_mb": 41, "events": 50, "captions": 50, "caption_errors": 0, "answers": 0}
+{"t": 30.0, "avail_mb": 2312, "swap_used_mb": 41, "events": 52, "captions": 52, "caption_errors": 0, "answers": 0}
+{"answer": {"t": 33.0, "q": "What is happening right now?", "intent": "describe", "latency_s": 2.974526664998848, "answer": "There are people walking around in the shopping mall. [19:05:40]"}}
+{"t": 40.0, "avail_mb": 2258, "swap_used_mb": 41, "events": 53, "captions": 53, "caption_errors": 0, "answers": 1}
+{"t": 50.0, "avail_mb": 2249, "swap_used_mb": 42, "events": 55, "captions": 55, "caption_errors": 0, "answers": 1}
+{"t": 60.0, "avail_mb": 2245, "swap_used_mb": 42, "events": 56, "captions": 56, "caption_errors": 0, "answers": 1}
+{"t": 70.0, "avail_mb": 2255, "swap_used_mb": 42, "events": 57, "captions": 57, "caption_errors": 0, "answers": 1}
+{"t": 80.1, "avail_mb": 2244, "swap_used_mb": 42, "events": 58, "captions": 58, "caption_errors": 0, "answers": 1}
+{"t": 90.1, "avail_mb": 2254, "swap_used_mb": 42, "events": 60, "captions": 60, "caption_errors": 0, "answers": 1}
+{"t": 100.1, "avail_mb": 2309, "swap_used_mb": 42, "events": 61, "captions": 61, "caption_errors": 0, "answers": 1}
+{"answer": {"t": 100.2, "q": "How many people are there?", "intent": "count", "latency_s": 0.10101242898963392, "answer": "I count 11 people in the live frame [19:06:50] (YOLOX detector)."}}
+{"t": 110.1, "avail_mb": 2264, "swap_used_mb": 42, "events": 62, "captions": 62, "caption_errors": 0, "answers": 2}
+{"t": 120.1, "avail_mb": 2241, "swap_used_mb": 42, "events": 64, "captions": 64, "caption_errors": 0, "answers": 2}
+{"t": 130.1, "avail_mb": 2251, "swap_used_mb": 43, "events": 65, "captions": 65, "caption_errors": 0, "answers": 2}
+{"t": 140.1, "avail_mb": 2238, "swap_used_mb": 43, "events": 66, "captions": 66, "caption_errors": 0, "answers": 2}
+{"t": 150.1, "avail_mb": 2236, "swap_used_mb": 43, "events": 67, "captions": 67, "caption_errors": 0, "answers": 2}
+{"t": 160.1, "avail_mb": 2240, "swap_used_mb": 43, "events": 68, "captions": 68, "caption_errors": 0, "answers": 2}
+{"t": 170.1, "avail_mb": 2244, "swap_used_mb": 43, "events": 70, "captions": 70, "caption_errors": 0, "answers": 2}
+{"answer": {"t": 173.2, "q": "What happened in the last minute?", "intent": "search", "latency_s": 3.0905268709757365, "answer": "In the last minute, the camera captured a bustling multi-level shopping mall with shoppers moving through the aisles, and a train passing through the scene. The count of people increased from 9 to 10,"}}
+{"t": 180.1, "avail_mb": 2293, "swap_used_mb": 43, "events": 71, "captions": 71, "caption_errors": 0, "answers": 3}
+{"t": 190.1, "avail_mb": 2245, "swap_used_mb": 43, "events": 72, "captions": 72, "caption_errors": 0, "answers": 3}
+{"t": 200.2, "avail_mb": 2251, "swap_used_mb": 43, "events": 74, "captions": 74, "caption_errors": 0, "answers": 3}
+{"t": 210.2, "avail_mb": 2256, "swap_used_mb": 43, "events": 75, "captions": 75, "caption_errors": 0, "answers": 3}
+{"t": 220.2, "avail_mb": 2289, "swap_used_mb": 43, "events": 77, "captions": 77, "caption_errors": 0, "answers": 3}
+{"t": 230.2, "avail_mb": 2235, "swap_used_mb": 43, "events": 78, "captions": 78, "caption_errors": 0, "answers": 3}
+{"t": 240.2, "avail_mb": 2283, "swap_used_mb": 43, "events": 79, "captions": 79, "caption_errors": 0, "answers": 3}
+{"answer": {"t": 240.3, "q": "Take a snapshot", "intent": "snapshot", "latency_s": 0.011461562011390924, "answer": "Snapshot saved [19:09:10]."}}
+{"t": 250.2, "avail_mb": 2201, "swap_used_mb": 43, "events": 80, "captions": 80, "caption_errors": 0, "answers": 4}
+{"t": 260.2, "avail_mb": 2207, "swap_used_mb": 43, "events": 81, "captions": 81, "caption_errors": 0, "answers": 4}
+{"t": 270.2, "avail_mb": 2197, "swap_used_mb": 43, "events": 82, "captions": 82, "caption_errors": 0, "answers": 4}
+{"t": 280.2, "avail_mb": 2206, "swap_used_mb": 43, "events": 84, "captions": 84, "caption_errors": 0, "answers": 4}
+{"t": 290.2, "avail_mb": 2242, "swap_used_mb": 43, "events": 86, "captions": 86, "caption_errors": 0, "answers": 4}
+{"t": 300.2, "avail_mb": 2232, "swap_used_mb": 43, "events": 88, "captions": 88, "caption_errors": 0, "answers": 4}
+{"t": 310.3, "avail_mb": 2282, "swap_used_mb": 43, "events": 89, "captions": 89, "caption_errors": 0, "answers": 4}
+{"answer": {"t": 310.4, "q": "How many cars are there?", "intent": "count", "latency_s": 0.10785093094455078, "answer": "I count 4 cars in the live frame [19:10:20] (YOLOX detector)."}}
+{"t": 320.3, "avail_mb": 2229, "swap_used_mb": 43, "events": 90, "captions": 90, "caption_errors": 0, "answers": 5}
+{"t": 330.3, "avail_mb": 2238, "swap_used_mb": 44, "events": 91, "captions": 91, "caption_errors": 0, "answers": 5}
+{"t": 340.3, "avail_mb": 2230, "swap_used_mb": 44, "events": 92, "captions": 92, "caption_errors": 0, "answers": 5}
+{"t": 350.3, "avail_mb": 2246, "swap_used_mb": 44, "events": 93, "captions": 93, "caption_errors": 0, "answers": 5}
+{"t": 360.3, "avail_mb": 2278, "swap_used_mb": 44, "events": 95, "captions": 95, "caption_errors": 0, "answers": 5}
+{"t": 370.3, "avail_mb": 2234, "swap_used_mb": 44, "events": 97, "captions": 97, "caption_errors": 0, "answers": 5}
+{"t": 380.3, "avail_mb": 2284, "swap_used_mb": 44, "events": 99, "captions": 99, "caption_errors": 0, "answers": 5}
+{"answer": {"t": 383.1, "q": "Is the road blocked?", "intent": "describe", "latency_s": 2.70902325498173, "answer": "yes [19:11:30]"}}
+{"t": 390.3, "avail_mb": 2274, "swap_used_mb": 44, "events": 100, "captions": 100, "caption_errors": 0, "answers": 6}
+{"t": 400.3, "avail_mb": 2228, "swap_used_mb": 44, "events": 101, "captions": 101, "caption_errors": 0, "answers": 6}
+{"t": 410.3, "avail_mb": 2276, "swap_used_mb": 44, "events": 102, "captions": 102, "caption_errors": 0, "answers": 6}
+{"t": 420.4, "avail_mb": 2242, "swap_used_mb": 44, "events": 103, "captions": 103, "caption_errors": 0, "answers": 6}
+{"t": 430.4, "avail_mb": 2284, "swap_used_mb": 44, "events": 104, "captions": 104, "caption_errors": 0, "answers": 6}
+{"t": 440.4, "avail_mb": 2201, "swap_used_mb": 44, "events": 105, "captions": 105, "caption_errors": 0, "answers": 6}
+{"t": 450.4, "avail_mb": 2232, "swap_used_mb": 44, "events": 107, "captions": 107, "caption_errors": 0, "answers": 6}
+{"answer": {"t": 454.3, "q": "What is happening right now?", "intent": "describe", "latency_s": 3.920011224981863, "answer": "The image shows a multi-level shopping mall with people walking around and using the escalators. There are various stores and shops on each level, and the mall is well-lit with modern design elements."}}
+{"t": 460.4, "avail_mb": 2202, "swap_used_mb": 44, "events": 108, "captions": 108, "caption_errors": 0, "answers": 7}
+{"t": 470.4, "avail_mb": 2205, "swap_used_mb": 44, "events": 109, "captions": 109, "caption_errors": 0, "answers": 7}
+{"t": 480.4, "avail_mb": 2198, "swap_used_mb": 44, "events": 110, "captions": 110, "caption_errors": 0, "answers": 7}
+{"t": 490.4, "avail_mb": 2206, "swap_used_mb": 44, "events": 111, "captions": 111, "caption_errors": 0, "answers": 7}
+{"t": 500.4, "avail_mb": 2288, "swap_used_mb": 44, "events": 113, "captions": 113, "caption_errors": 0, "answers": 7}
+{"t": 510.4, "avail_mb": 2230, "swap_used_mb": 44, "events": 114, "captions": 114, "caption_errors": 0, "answers": 7}
+{"t": 520.4, "avail_mb": 2238, "swap_used_mb": 44, "events": 115, "captions": 115, "caption_errors": 0, "answers": 7}
+{"answer": {"t": 520.6, "q": "How many people are there?", "intent": "count", "latency_s": 0.12951857404550537, "answer": "I count 6 people in the live frame [19:13:50] (YOLOX detector)."}}
+{"t": 530.4, "avail_mb": 2235, "swap_used_mb": 44, "events": 117, "captions": 117, "caption_errors": 0, "answers": 8}
+{"t": 540.5, "avail_mb": 2196, "swap_used_mb": 44, "events": 119, "captions": 119, "caption_errors": 0, "answers": 8}
+{"t": 550.5, "avail_mb": 2271, "swap_used_mb": 44, "events": 121, "captions": 121, "caption_errors": 0, "answers": 8}
+{"t": 560.5, "avail_mb": 2228, "swap_used_mb": 44, "events": 122, "captions": 122, "caption_errors": 0, "answers": 8}
+{"t": 570.5, "avail_mb": 2266, "swap_used_mb": 44, "events": 123, "captions": 123, "caption_errors": 0, "answers": 8}
+{"t": 580.5, "avail_mb": 2190, "swap_used_mb": 44, "events": 124, "captions": 124, "caption_errors": 0, "answers": 8}
+{"t": 590.5, "avail_mb": 2195, "swap_used_mb": 44, "events": 125, "captions": 125, "caption_errors": 0, "answers": 8}
+{"answer": {"t": 596.7, "q": "What happened in the last minute?", "intent": "search", "latency_s": 6.158668198972009, "answer": "In the last minute, the scene shifted from a shopping mall to a city street at dusk. At [19:14:42], the camera captured a city street with pedestrians crossing, cars stopped at red lights, and constru"}}
+{"t": 600.5, "avail_mb": 2191, "swap_used_mb": 44, "events": 126, "captions": 126, "caption_errors": 0, "answers": 9}
+{"t": 610.5, "avail_mb": 2192, "swap_used_mb": 44, "events": 128, "captions": 128, "caption_errors": 0, "answers": 9}
+{"t": 620.5, "avail_mb": 2193, "swap_used_mb": 44, "events": 130, "captions": 130, "caption_errors": 0, "answers": 9}
+{"t": 630.5, "avail_mb": 2223, "swap_used_mb": 44, "events": 132, "captions": 132, "caption_errors": 0, "answers": 9}
+{"t": 640.5, "avail_mb": 2263, "swap_used_mb": 44, "events": 133, "captions": 133, "caption_errors": 0, "answers": 9}
+{"t": 650.5, "avail_mb": 2218, "swap_used_mb": 44, "events": 134, "captions": 134, "caption_errors": 0, "answers": 9}
+{"t": 660.6, "avail_mb": 2222, "swap_used_mb": 44, "events": 135, "captions": 135, "caption_errors": 0, "answers": 9}
+{"answer": {"t": 660.6, "q": "Take a snapshot", "intent": "snapshot", "latency_s": 0.006951807998120785, "answer": "Snapshot saved [19:16:10]."}}
+{"t": 670.6, "avail_mb": 2227, "swap_used_mb": 44, "events": 136, "captions": 136, "caption_errors": 0, "answers": 10}
+{"t": 680.6, "avail_mb": 2224, "swap_used_mb": 44, "events": 137, "captions": 137, "caption_errors": 0, "answers": 10}
+{"t": 690.6, "avail_mb": 2219, "swap_used_mb": 45, "events": 139, "captions": 139, "caption_errors": 0, "answers": 10}
+{"t": 700.6, "avail_mb": 2225, "swap_used_mb": 45, "events": 141, "captions": 141, "caption_errors": 0, "answers": 10}
+{"t": 710.6, "avail_mb": 2273, "swap_used_mb": 45, "events": 143, "captions": 143, "caption_errors": 0, "answers": 10}
+{"t": 720.6, "avail_mb": 2217, "swap_used_mb": 45, "events": 144, "captions": 144, "caption_errors": 0, "answers": 10}
+{"answer": {"t": 720.7, "q": "How many cars are there?", "intent": "count", "latency_s": 0.10161928198067471, "answer": "I count 5 cars in the live frame [19:17:10] (YOLOX detector)."}}
+{"t": 730.6, "avail_mb": 2283, "swap_used_mb": 45, "events": 145, "captions": 145, "caption_errors": 0, "answers": 11}
+{"t": 740.6, "avail_mb": 2239, "swap_used_mb": 45, "events": 146, "captions": 146, "caption_errors": 0, "answers": 11}
+{"t": 750.6, "avail_mb": 2269, "swap_used_mb": 45, "events": 147, "captions": 147, "caption_errors": 0, "answers": 11}
+{"t": 760.6, "avail_mb": 2221, "swap_used_mb": 45, "events": 148, "captions": 148, "caption_errors": 0, "answers": 11}
+{"t": 770.6, "avail_mb": 2198, "swap_used_mb": 45, "events": 149, "captions": 149, "caption_errors": 0, "answers": 11}
+{"t": 780.7, "avail_mb": 2224, "swap_used_mb": 45, "events": 152, "captions": 152, "caption_errors": 0, "answers": 11}
+{"t": 790.7, "avail_mb": 2215, "swap_used_mb": 45, "events": 154, "captions": 154, "caption_errors": 0, "answers": 11}
+{"answer": {"t": 793.2, "q": "Is the road blocked?", "intent": "describe", "latency_s": 2.4928328070091084, "answer": "yes [19:18:20]"}}
+{"t": 800.7, "avail_mb": 2214, "swap_used_mb": 45, "events": 154, "captions": 154, "caption_errors": 0, "answers": 12}
+{"t": 810.7, "avail_mb": 2210, "swap_used_mb": 45, "events": 155, "captions": 155, "caption_errors": 0, "answers": 12}
+{"t": 820.7, "avail_mb": 2201, "swap_used_mb": 45, "events": 156, "captions": 156, "caption_errors": 0, "answers": 12}
+{"t": 830.7, "avail_mb": 2277, "swap_used_mb": 45, "events": 158, "captions": 158, "caption_errors": 0, "answers": 12}
+{"t": 840.7, "avail_mb": 2231, "swap_used_mb": 45, "events": 159, "captions": 159, "caption_errors": 0, "answers": 12}
+{"t": 850.7, "avail_mb": 2234, "swap_used_mb": 45, "events": 160, "captions": 160, "caption_errors": 0, "answers": 12}
+{"t": 860.7, "avail_mb": 2245, "swap_used_mb": 45, "events": 162, "captions": 162, "caption_errors": 0, "answers": 12}
+{"answer": {"t": 865.6, "q": "What is happening right now?", "intent": "describe", "latency_s": 4.856136907998007, "answer": "There are people walking around in the shopping mall. [19:19:30]"}}
+{"t": 870.7, "avail_mb": 2240, "swap_used_mb": 45, "events": 164, "captions": 164, "caption_errors": 0, "answers": 13}
+{"t": 880.7, "avail_mb": 2245, "swap_used_mb": 45, "events": 165, "captions": 165, "caption_errors": 0, "answers": 13}
+{"t": 890.7, "avail_mb": 2237, "swap_used_mb": 45, "events": 166, "captions": 166, "caption_errors": 0, "answers": 13}
+{"t": 900.7, "avail_mb": 2225, "swap_used_mb": 45, "events": 167, "captions": 167, "caption_errors": 0, "answers": 13}
+{"t": 910.8, "avail_mb": 2262, "swap_used_mb": 45, "events": 169, "captions": 169, "caption_errors": 0, "answers": 13}
+{"t": 920.8, "avail_mb": 2195, "swap_used_mb": 45, "events": 169, "captions": 169, "caption_errors": 0, "answers": 13}
+{"t": 930.8, "avail_mb": 2197, "swap_used_mb": 45, "events": 170, "captions": 170, "caption_errors": 0, "answers": 13}
+{"answer": {"t": 931.0, "q": "How many people are there?", "intent": "count", "latency_s": 0.1985835189698264, "answer": "I count 5 people in the live frame [19:20:40] (YOLOX detector)."}}
+{"t": 940.8, "avail_mb": 2210, "swap_used_mb": 45, "events": 172, "captions": 172, "caption_errors": 0, "answers": 14}
+{"t": 950.8, "avail_mb": 2221, "swap_used_mb": 45, "events": 173, "captions": 173, "caption_errors": 0, "answers": 14}
+{"t": 960.8, "avail_mb": 2281, "swap_used_mb": 45, "events": 175, "captions": 175, "caption_errors": 0, "answers": 14}
+{"t": 970.8, "avail_mb": 2227, "swap_used_mb": 45, "events": 176, "captions": 176, "caption_errors": 0, "answers": 14}
+{"t": 980.8, "avail_mb": 2277, "swap_used_mb": 45, "events": 177, "captions": 177, "caption_errors": 0, "answers": 14}
+{"t": 990.8, "avail_mb": 2227, "swap_used_mb": 45, "events": 178, "captions": 178, "caption_errors": 0, "answers": 14}
+{"t": 1000.8, "avail_mb": 2229, "swap_used_mb": 45, "events": 179, "captions": 179, "caption_errors": 0, "answers": 14}
+{"answer": {"t": 1007.3, "q": "What happened in the last minute?", "intent": "search", "latency_s": 6.47479004599154, "answer": "In the last minute, the scene shifted from a shopping mall to a city street at dusk. At [19:21:32], the camera captured a city street with pedestrians crossing, cars stopped at traffic lights, and a t"}}
+{"t": 1010.8, "avail_mb": 2251, "swap_used_mb": 45, "events": 180, "captions": 180, "caption_errors": 0, "answers": 15}
+{"t": 1020.8, "avail_mb": 2252, "swap_used_mb": 45, "events": 182, "captions": 182, "caption_errors": 0, "answers": 15}
+{"t": 1030.8, "avail_mb": 2238, "swap_used_mb": 45, "events": 184, "captions": 184, "caption_errors": 0, "answers": 15}
+{"t": 1040.9, "avail_mb": 2234, "swap_used_mb": 45, "events": 186, "captions": 186, "caption_errors": 0, "answers": 15}
+{"t": 1050.9, "avail_mb": 2286, "swap_used_mb": 45, "events": 187, "captions": 187, "caption_errors": 0, "answers": 15}
+{"t": 1060.9, "avail_mb": 2230, "swap_used_mb": 45, "events": 188, "captions": 188, "caption_errors": 0, "answers": 15}
+{"t": 1070.9, "avail_mb": 2278, "swap_used_mb": 45, "events": 189, "captions": 189, "caption_errors": 0, "answers": 15}
+{"answer": {"t": 1070.9, "q": "Take a snapshot", "intent": "snapshot", "latency_s": 0.00751144002424553, "answer": "Snapshot saved [19:23:00]."}}
+{"t": 1080.9, "avail_mb": 2219, "swap_used_mb": 45, "events": 190, "captions": 190, "caption_errors": 0, "answers": 16}
+{"t": 1090.9, "avail_mb": 2286, "swap_used_mb": 45, "events": 191, "captions": 191, "caption_errors": 0, "answers": 16}
+{"t": 1100.9, "avail_mb": 2208, "swap_used_mb": 45, "events": 192, "captions": 192, "caption_errors": 0, "answers": 16}
+{"t": 1110.9, "avail_mb": 2283, "swap_used_mb": 45, "events": 195, "captions": 195, "caption_errors": 0, "answers": 16}
+{"t": 1120.9, "avail_mb": 2278, "swap_used_mb": 45, "events": 197, "captions": 197, "caption_errors": 0, "answers": 16}
+{"t": 1130.9, "avail_mb": 2234, "swap_used_mb": 45, "events": 198, "captions": 198, "caption_errors": 0, "answers": 16}
+{"answer": {"t": 1131.1, "q": "How many cars are there?", "intent": "count", "latency_s": 0.0993776639807038, "answer": "I count 5 cars in the live frame [19:24:01] (YOLOX detector)."}}
+{"t": 1140.9, "avail_mb": 2205, "swap_used_mb": 45, "events": 198, "captions": 198, "caption_errors": 0, "answers": 17}
+{"t": 1150.9, "avail_mb": 2197, "swap_used_mb": 45, "events": 199, "captions": 199, "caption_errors": 0, "answers": 17}
+{"t": 1161.0, "avail_mb": 2279, "swap_used_mb": 45, "events": 201, "captions": 201, "caption_errors": 0, "answers": 17}
+{"t": 1171.0, "avail_mb": 2231, "swap_used_mb": 45, "events": 202, "captions": 202, "caption_errors": 0, "answers": 17}
+{"t": 1181.0, "avail_mb": 2234, "swap_used_mb": 45, "events": 203, "captions": 203, "caption_errors": 0, "answers": 17}
+{"t": 1191.0, "avail_mb": 2207, "swap_used_mb": 45, "events": 205, "captions": 205, "caption_errors": 0, "answers": 17}
+{"t": 1201.0, "avail_mb": 2230, "swap_used_mb": 45, "events": 207, "captions": 207, "caption_errors": 0, "answers": 17}
+{"answer": {"t": 1205.9, "q": "Is the road blocked?", "intent": "describe", "latency_s": 4.905721412971616, "answer": "yes [19:25:11]"}}
+{"t": 1211.0, "avail_mb": 2234, "swap_used_mb": 45, "events": 208, "captions": 208, "caption_errors": 0, "answers": 18}
+{"t": 1221.0, "avail_mb": 2224, "swap_used_mb": 45, "events": 209, "captions": 209, "caption_errors": 0, "answers": 18}
+{"t": 1231.0, "avail_mb": 2249, "swap_used_mb": 45, "events": 210, "captions": 210, "caption_errors": 0, "answers": 18}
+{"t": 1241.0, "avail_mb": 2281, "swap_used_mb": 45, "events": 212, "captions": 212, "caption_errors": 0, "answers": 18}
+{"t": 1251.0, "avail_mb": 2198, "swap_used_mb": 45, "events": 212, "captions": 212, "caption_errors": 0, "answers": 18}
+{"t": 1261.0, "avail_mb": 2201, "swap_used_mb": 45, "events": 213, "captions": 213, "caption_errors": 0, "answers": 18}
+{"t": 1271.1, "avail_mb": 2196, "swap_used_mb": 45, "events": 215, "captions": 215, "caption_errors": 0, "answers": 18}
+{"answer": {"t": 1274.2, "q": "What is happening right now?", "intent": "describe", "latency_s": 3.097630698001012, "answer": "There are people walking around in the shopping mall. [19:26:21]"}}
+{"t": 1281.1, "avail_mb": 2271, "swap_used_mb": 45, "events": 217, "captions": 217, "caption_errors": 0, "answers": 19}
+{"t": 1291.1, "avail_mb": 2279, "swap_used_mb": 45, "events": 219, "captions": 219, "caption_errors": 0, "answers": 19}
+{"t": 1301.1, "avail_mb": 2239, "swap_used_mb": 45, "events": 220, "captions": 220, "caption_errors": 0, "answers": 19}
+{"t": 1311.1, "avail_mb": 2285, "swap_used_mb": 45, "events": 221, "captions": 221, "caption_errors": 0, "answers": 19}
+{"t": 1321.1, "avail_mb": 2233, "swap_used_mb": 45, "events": 222, "captions": 222, "caption_errors": 0, "answers": 19}
+{"t": 1331.1, "avail_mb": 2234, "swap_used_mb": 45, "events": 223, "captions": 223, "caption_errors": 0, "answers": 19}
+{"t": 1341.1, "avail_mb": 2223, "swap_used_mb": 45, "events": 224, "captions": 224, "caption_errors": 0, "answers": 19}
+{"answer": {"t": 1341.3, "q": "How many people are there?", "intent": "count", "latency_s": 0.14550191099988297, "answer": "I count 7 people in the live frame [19:27:31] (YOLOX detector)."}}
+{"t": 1351.1, "avail_mb": 2223, "swap_used_mb": 45, "events": 226, "captions": 226, "caption_errors": 0, "answers": 20}
+{"t": 1361.1, "avail_mb": 2194, "swap_used_mb": 45, "events": 227, "captions": 227, "caption_errors": 0, "answers": 20}
+{"t": 1371.1, "avail_mb": 2207, "swap_used_mb": 45, "events": 229, "captions": 229, "caption_errors": 0, "answers": 20}
+{"t": 1381.2, "avail_mb": 2202, "swap_used_mb": 45, "events": 230, "captions": 230, "caption_errors": 0, "answers": 20}
+{"t": 1391.2, "avail_mb": 2202, "swap_used_mb": 45, "events": 231, "captions": 231, "caption_errors": 0, "answers": 20}
+{"t": 1401.2, "avail_mb": 2191, "swap_used_mb": 45, "events": 232, "captions": 232, "caption_errors": 0, "answers": 20}
+{"t": 1411.2, "avail_mb": 2221, "swap_used_mb": 45, "events": 234, "captions": 234, "caption_errors": 0, "answers": 20}
+{"answer": {"t": 1414.2, "q": "What happened in the last minute?", "intent": "search", "latency_s": 3.0126422680332325, "answer": "In the last minute, the camera captured a bustling multi-level shopping mall with shoppers moving through the aisles, and a train on the lower level. The scene was observed at [19:28:28] and [19:28:32"}}
+{"t": 1421.2, "avail_mb": 2265, "swap_used_mb": 45, "events": 235, "captions": 235, "caption_errors": 0, "answers": 21}
+{"t": 1431.2, "avail_mb": 2199, "swap_used_mb": 46, "events": 236, "captions": 236, "caption_errors": 0, "answers": 21}
+{"t": 1441.2, "avail_mb": 2247, "swap_used_mb": 46, "events": 238, "captions": 238, "caption_errors": 0, "answers": 21}
+{"t": 1451.2, "avail_mb": 2234, "swap_used_mb": 46, "events": 240, "captions": 240, "caption_errors": 0, "answers": 21}
+{"t": 1461.2, "avail_mb": 2240, "swap_used_mb": 46, "events": 241, "captions": 241, "caption_errors": 0, "answers": 21}
+{"t": 1471.2, "avail_mb": 2234, "swap_used_mb": 46, "events": 242, "captions": 242, "caption_errors": 0, "answers": 21}
+{"t": 1481.2, "avail_mb": 2238, "swap_used_mb": 46, "events": 243, "captions": 243, "caption_errors": 0, "answers": 21}
+{"answer": {"t": 1481.3, "q": "Take a snapshot", "intent": "snapshot", "latency_s": 0.005949952988885343, "answer": "Snapshot saved [19:29:51]."}}
+{"t": 1491.2, "avail_mb": 2276, "swap_used_mb": 46, "events": 245, "captions": 245, "caption_errors": 0, "answers": 22}
+{"t": 1501.2, "avail_mb": 2229, "swap_used_mb": 46, "events": 246, "captions": 246, "caption_errors": 0, "answers": 22}
+{"t": 1511.3, "avail_mb": 2234, "swap_used_mb": 46, "events": 247, "captions": 247, "caption_errors": 0, "answers": 22}
+{"t": 1521.3, "avail_mb": 2286, "swap_used_mb": 46, "events": 249, "captions": 249, "caption_errors": 0, "answers": 22}
+{"t": 1531.3, "avail_mb": 2206, "swap_used_mb": 46, "events": 250, "captions": 250, "caption_errors": 0, "answers": 22}
+{"t": 1541.3, "avail_mb": 2230, "swap_used_mb": 46, "events": 252, "captions": 252, "caption_errors": 0, "answers": 22}
+{"answer": {"t": 1541.4, "q": "How many cars are there?", "intent": "count", "latency_s": 0.10939377901377156, "answer": "I count 4 cars in the live frame [19:30:51] (YOLOX detector)."}}
+{"t": 1551.3, "avail_mb": 2270, "swap_used_mb": 46, "events": 253, "captions": 253, "caption_errors": 0, "answers": 23}
+{"t": 1561.3, "avail_mb": 2231, "swap_used_mb": 46, "events": 254, "captions": 254, "caption_errors": 0, "answers": 23}
+{"t": 1571.3, "avail_mb": 2227, "swap_used_mb": 46, "events": 256, "captions": 256, "caption_errors": 0, "answers": 23}
+{"t": 1581.3, "avail_mb": 2270, "swap_used_mb": 46, "events": 257, "captions": 257, "caption_errors": 0, "answers": 23}
+{"t": 1591.3, "avail_mb": 2244, "swap_used_mb": 46, "events": 258, "captions": 258, "caption_errors": 0, "answers": 23}
+{"t": 1601.3, "avail_mb": 2209, "swap_used_mb": 46, "events": 259, "captions": 259, "caption_errors": 0, "answers": 23}
+{"t": 1611.3, "avail_mb": 2231, "swap_used_mb": 46, "events": 262, "captions": 262, "caption_errors": 0, "answers": 23}
+{"answer": {"t": 1617.1, "q": "Is the road blocked?", "intent": "describe", "latency_s": 5.69566962501267, "answer": "cannot tell [19:32:01]"}}
+{"t": 1621.3, "avail_mb": 2280, "swap_used_mb": 46, "events": 264, "captions": 264, "caption_errors": 0, "answers": 24}
+{"t": 1631.4, "avail_mb": 2232, "swap_used_mb": 46, "events": 265, "captions": 265, "caption_errors": 0, "answers": 24}
+{"t": 1641.4, "avail_mb": 2274, "swap_used_mb": 46, "events": 266, "captions": 266, "caption_errors": 0, "answers": 24}
+{"t": 1651.4, "avail_mb": 2234, "swap_used_mb": 46, "events": 267, "captions": 267, "caption_errors": 0, "answers": 24}
+{"t": 1661.4, "avail_mb": 2250, "swap_used_mb": 46, "events": 268, "captions": 268, "caption_errors": 0, "answers": 24}
+{"t": 1671.4, "avail_mb": 2239, "swap_used_mb": 46, "events": 269, "captions": 269, "caption_errors": 0, "answers": 24}
+{"t": 1681.4, "avail_mb": 2239, "swap_used_mb": 46, "events": 271, "captions": 271, "caption_errors": 0, "answers": 24}
+{"answer": {"t": 1686.5, "q": "What is happening right now?", "intent": "describe", "latency_s": 5.102714791020844, "answer": "There are people walking around in the shopping mall. [19:33:11]"}}
+{"t": 1691.4, "avail_mb": 2227, "swap_used_mb": 46, "events": 272, "captions": 272, "caption_errors": 0, "answers": 25}
+{"t": 1701.4, "avail_mb": 2225, "swap_used_mb": 46, "events": 274, "captions": 274, "caption_errors": 0, "answers": 25}
+{"t": 1711.4, "avail_mb": 2268, "swap_used_mb": 46, "events": 275, "captions": 275, "caption_errors": 0, "answers": 25}
+{"t": 1721.4, "avail_mb": 2226, "swap_used_mb": 46, "events": 276, "captions": 276, "caption_errors": 0, "answers": 25}
+{"t": 1731.4, "avail_mb": 2287, "swap_used_mb": 46, "events": 277, "captions": 277, "caption_errors": 0, "answers": 25}
+{"t": 1741.4, "avail_mb": 2234, "swap_used_mb": 46, "events": 278, "captions": 278, "caption_errors": 0, "answers": 25}
+{"t": 1751.5, "avail_mb": 2279, "swap_used_mb": 46, "events": 279, "captions": 279, "caption_errors": 0, "answers": 25}
+{"answer": {"t": 1751.6, "q": "How many people are there?", "intent": "count", "latency_s": 0.1295977639965713, "answer": "I count 8 people in the live frame [19:34:21] (YOLOX detector)."}}
+{"t": 1761.5, "avail_mb": 2277, "swap_used_mb": 46, "events": 281, "captions": 281, "caption_errors": 0, "answers": 26}
+{"t": 1771.5, "avail_mb": 2270, "swap_used_mb": 46, "events": 283, "captions": 283, "caption_errors": 0, "answers": 26}
+{"t": 1781.5, "avail_mb": 2272, "swap_used_mb": 46, "events": 285, "captions": 285, "caption_errors": 0, "answers": 26}
+{"t": 1791.5, "avail_mb": 2216, "swap_used_mb": 46, "events": 286, "captions": 286, "caption_errors": 0, "answers": 26}
+{"t": 1801.5, "avail_mb": 2203, "swap_used_mb": 46, "events": 286, "captions": 286, "caption_errors": 0, "answers": 26}
+{"t": 1811.5, "avail_mb": 2241, "swap_used_mb": 46, "events": 288, "captions": 288, "caption_errors": 0, "answers": 26}
+{"t": 1821.5, "avail_mb": 2273, "swap_used_mb": 46, "events": 289, "captions": 289, "caption_errors": 0, "answers": 26}
+{"answer": {"t": 1827.8, "q": "What happened in the last minute?", "intent": "search", "latency_s": 6.214367945038248, "answer": "In the last minute, the scene shifted from a shopping mall to a city street at dusk. At [19:34:47], the camera captured a city street with pedestrians crossing, cars stopped at traffic lights, and a c"}}
+{"t": 1831.5, "avail_mb": 2217, "swap_used_mb": 46, "events": 290, "captions": 290, "caption_errors": 0, "answers": 27}
+{"t": 1841.5, "avail_mb": 2199, "swap_used_mb": 46, "events": 291, "captions": 291, "caption_errors": 0, "answers": 27}
+{"t": 1851.5, "avail_mb": 2195, "swap_used_mb": 46, "events": 293, "captions": 293, "caption_errors": 0, "answers": 27}
+{"t": 1861.5, "avail_mb": 2211, "swap_used_mb": 46, "events": 295, "captions": 295, "caption_errors": 0, "answers": 27}
+{"t": 1871.5, "avail_mb": 2244, "swap_used_mb": 46, "events": 296, "captions": 296, "caption_errors": 0, "answers": 27}
+{"t": 1881.5, "avail_mb": 2248, "swap_used_mb": 46, "events": 297, "captions": 297, "caption_errors": 0, "answers": 27}
+{"t": 1891.5, "avail_mb": 2227, "swap_used_mb": 46, "events": 298, "captions": 298, "caption_errors": 0, "answers": 27}
+{"answer": {"t": 1891.6, "q": "Take a snapshot", "intent": "snapshot", "latency_s": 0.007292800000868738, "answer": "Snapshot saved [19:36:41]."}}
+{"t": 1901.6, "avail_mb": 2221, "swap_used_mb": 46, "events": 300, "captions": 300, "caption_errors": 0, "answers": 28}
+{"t": 1911.6, "avail_mb": 2267, "swap_used_mb": 46, "events": 301, "captions": 301, "caption_errors": 0, "answers": 28}
+{"t": 1921.6, "avail_mb": 2215, "swap_used_mb": 46, "events": 302, "captions": 302, "caption_errors": 0, "answers": 28}
+{"t": 1931.6, "avail_mb": 2211, "swap_used_mb": 46, "events": 304, "captions": 304, "caption_errors": 0, "answers": 28}
+{"t": 1941.6, "avail_mb": 2213, "swap_used_mb": 46, "events": 306, "captions": 306, "caption_errors": 0, "answers": 28}
+{"t": 1951.6, "avail_mb": 2273, "swap_used_mb": 46, "events": 307, "captions": 307, "caption_errors": 0, "answers": 28}
+{"answer": {"t": 1951.8, "q": "How many cars are there?", "intent": "count", "latency_s": 0.12263299495680258, "answer": "I count 4 cars in the live frame [19:37:41] (YOLOX detector)."}}
+{"t": 1961.6, "avail_mb": 2226, "swap_used_mb": 46, "events": 308, "captions": 308, "caption_errors": 0, "answers": 29}
+{"t": 1971.6, "avail_mb": 2273, "swap_used_mb": 46, "events": 309, "captions": 309, "caption_errors": 0, "answers": 29}
+{"t": 1981.6, "avail_mb": 2190, "swap_used_mb": 46, "events": 310, "captions": 310, "caption_errors": 0, "answers": 29}
+{"t": 1991.6, "avail_mb": 2190, "swap_used_mb": 46, "events": 311, "captions": 311, "caption_errors": 0, "answers": 29}
+{"t": 2001.6, "avail_mb": 2193, "swap_used_mb": 46, "events": 312, "captions": 312, "caption_errors": 0, "answers": 29}
+{"t": 2011.7, "avail_mb": 2215, "swap_used_mb": 46, "events": 314, "captions": 314, "caption_errors": 0, "answers": 29}
+{"t": 2021.7, "avail_mb": 2235, "swap_used_mb": 46, "events": 315, "captions": 315, "caption_errors": 0, "answers": 29}
+{"answer": {"t": 2026.4, "q": "Is the road blocked?", "intent": "describe", "latency_s": 4.763679938041605, "answer": "cannot tell [19:38:51]"}}
+{"t": 2031.7, "avail_mb": 2228, "swap_used_mb": 46, "events": 317, "captions": 317, "caption_errors": 0, "answers": 30}
+{"t": 2041.7, "avail_mb": 2271, "swap_used_mb": 46, "events": 318, "captions": 318, "caption_errors": 0, "answers": 30}
+{"t": 2051.7, "avail_mb": 2223, "swap_used_mb": 46, "events": 319, "captions": 319, "caption_errors": 0, "answers": 30}
+{"t": 2061.7, "avail_mb": 2265, "swap_used_mb": 46, "events": 320, "captions": 320, "caption_errors": 0, "answers": 30}
+{"t": 2071.7, "avail_mb": 2218, "swap_used_mb": 46, "events": 321, "captions": 321, "caption_errors": 0, "answers": 30}
+{"t": 2081.7, "avail_mb": 2265, "swap_used_mb": 46, "events": 322, "captions": 322, "caption_errors": 0, "answers": 30}
+{"t": 2091.7, "avail_mb": 2272, "swap_used_mb": 46, "events": 323, "captions": 323, "caption_errors": 0, "answers": 30}
+{"answer": {"t": 2095.3, "q": "What is happening right now?", "intent": "describe", "latency_s": 3.5578825570410118, "answer": "The image shows a multi-level shopping mall with people walking around and on the escalators. There are various stores and shops visible on different levels. [19:40:01]"}}
+{"t": 2101.7, "avail_mb": 2214, "swap_used_mb": 46, "events": 325, "captions": 325, "caption_errors": 0, "answers": 31}
+{"t": 2111.7, "avail_mb": 2274, "swap_used_mb": 46, "events": 327, "captions": 327, "caption_errors": 0, "answers": 31}
+{"t": 2121.7, "avail_mb": 2232, "swap_used_mb": 46, "events": 328, "captions": 328, "caption_errors": 0, "answers": 31}
+{"t": 2131.7, "avail_mb": 2189, "swap_used_mb": 46, "events": 328, "captions": 328, "caption_errors": 0, "answers": 31}
+{"t": 2141.7, "avail_mb": 2222, "swap_used_mb": 46, "events": 330, "captions": 330, "caption_errors": 0, "answers": 31}
+{"t": 2151.8, "avail_mb": 2269, "swap_used_mb": 46, "events": 331, "captions": 331, "caption_errors": 0, "answers": 31}
+{"t": 2161.8, "avail_mb": 2223, "swap_used_mb": 46, "events": 332, "captions": 332, "caption_errors": 0, "answers": 31}
+{"answer": {"t": 2161.9, "q": "How many people are there?", "intent": "count", "latency_s": 0.10070754803018644, "answer": "I count 11 people in the live frame [19:41:11] (YOLOX detector)."}}
+{"t": 2171.8, "avail_mb": 2200, "swap_used_mb": 46, "events": 333, "captions": 333, "caption_errors": 0, "answers": 32}
+{"t": 2181.8, "avail_mb": 2276, "swap_used_mb": 46, "events": 335, "captions": 335, "caption_errors": 0, "answers": 32}
+{"t": 2191.8, "avail_mb": 2182, "swap_used_mb": 46, "events": 336, "captions": 336, "caption_errors": 0, "answers": 32}
+{"t": 2201.8, "avail_mb": 2191, "swap_used_mb": 46, "events": 337, "captions": 337, "caption_errors": 0, "answers": 32}
+{"t": 2211.8, "avail_mb": 2192, "swap_used_mb": 46, "events": 338, "captions": 338, "caption_errors": 0, "answers": 32}
+{"t": 2221.8, "avail_mb": 2186, "swap_used_mb": 46, "events": 339, "captions": 339, "caption_errors": 0, "answers": 32}
+{"t": 2231.8, "avail_mb": 2282, "swap_used_mb": 46, "events": 341, "captions": 341, "caption_errors": 0, "answers": 32}
+{"answer": {"t": 2234.5, "q": "What happened in the last minute?", "intent": "search", "latency_s": 2.6598270509857684, "answer": "In the last minute, the camera captured a bustling multi-level shopping mall with shoppers walking, standing, and browsing stores, and a few people on the lower level near a central atrium. This scene"}}
+{"t": 2241.8, "avail_mb": 2237, "swap_used_mb": 46, "events": 342, "captions": 342, "caption_errors": 0, "answers": 33}
+{"t": 2251.9, "avail_mb": 2273, "swap_used_mb": 46, "events": 343, "captions": 343, "caption_errors": 0, "answers": 33}
+{"t": 2261.9, "avail_mb": 2227, "swap_used_mb": 46, "events": 345, "captions": 345, "caption_errors": 0, "answers": 33}
+{"t": 2271.9, "avail_mb": 2223, "swap_used_mb": 46, "events": 347, "captions": 347, "caption_errors": 0, "answers": 33}
+{"t": 2281.9, "avail_mb": 2264, "swap_used_mb": 46, "events": 349, "captions": 349, "caption_errors": 0, "answers": 33}
+{"t": 2291.9, "avail_mb": 2213, "swap_used_mb": 46, "events": 350, "captions": 350, "caption_errors": 0, "answers": 33}
+{"t": 2301.9, "avail_mb": 2265, "swap_used_mb": 46, "events": 351, "captions": 351, "caption_errors": 0, "answers": 33}
+{"answer": {"t": 2301.9, "q": "Take a snapshot", "intent": "snapshot", "latency_s": 0.007629700994584709, "answer": "Snapshot saved [19:43:32]."}}
+{"t": 2311.9, "avail_mb": 2185, "swap_used_mb": 46, "events": 352, "captions": 352, "caption_errors": 0, "answers": 34}
+{"t": 2321.9, "avail_mb": 2211, "swap_used_mb": 46, "events": 353, "captions": 353, "caption_errors": 0, "answers": 34}
+{"t": 2331.9, "avail_mb": 2195, "swap_used_mb": 46, "events": 354, "captions": 354, "caption_errors": 0, "answers": 34}
+{"t": 2341.9, "avail_mb": 2195, "swap_used_mb": 46, "events": 356, "captions": 356, "caption_errors": 0, "answers": 34}
+{"t": 2351.9, "avail_mb": 2216, "swap_used_mb": 46, "events": 358, "captions": 358, "caption_errors": 0, "answers": 34}
+{"t": 2361.9, "avail_mb": 2222, "swap_used_mb": 46, "events": 360, "captions": 360, "caption_errors": 0, "answers": 34}
+{"answer": {"t": 2362.1, "q": "How many cars are there?", "intent": "count", "latency_s": 0.10469787998590618, "answer": "I count 5 cars in the live frame [19:44:32] (YOLOX detector)."}}
+{"t": 2372.0, "avail_mb": 2269, "swap_used_mb": 46, "events": 361, "captions": 361, "caption_errors": 0, "answers": 35}
+{"t": 2382.0, "avail_mb": 2186, "swap_used_mb": 46, "events": 361, "captions": 361, "caption_errors": 0, "answers": 35}
+{"t": 2392.0, "avail_mb": 2260, "swap_used_mb": 46, "events": 363, "captions": 363, "caption_errors": 0, "answers": 35}
+{"t": 2402.0, "avail_mb": 2229, "swap_used_mb": 46, "events": 364, "captions": 364, "caption_errors": 0, "answers": 35}
+{"t": 2412.0, "avail_mb": 2275, "swap_used_mb": 46, "events": 365, "captions": 365, "caption_errors": 0, "answers": 35}
+{"t": 2422.0, "avail_mb": 2267, "swap_used_mb": 46, "events": 367, "captions": 367, "caption_errors": 0, "answers": 35}
+{"t": 2432.0, "avail_mb": 2231, "swap_used_mb": 46, "events": 369, "captions": 369, "caption_errors": 0, "answers": 35}
+{"answer": {"t": 2438.1, "q": "Is the road blocked?", "intent": "describe", "latency_s": 6.114233261963818, "answer": "cannot tell [19:45:42]"}}
+{"t": 2442.0, "avail_mb": 2226, "swap_used_mb": 46, "events": 371, "captions": 371, "caption_errors": 0, "answers": 36}
+{"t": 2452.0, "avail_mb": 2264, "swap_used_mb": 46, "events": 372, "captions": 372, "caption_errors": 0, "answers": 36}
+{"t": 2462.0, "avail_mb": 2230, "swap_used_mb": 46, "events": 373, "captions": 373, "caption_errors": 0, "answers": 36}
+{"t": 2472.0, "avail_mb": 2276, "swap_used_mb": 46, "events": 374, "captions": 374, "caption_errors": 0, "answers": 36}
+{"t": 2482.0, "avail_mb": 2229, "swap_used_mb": 46, "events": 375, "captions": 375, "caption_errors": 0, "answers": 36}
+{"t": 2492.1, "avail_mb": 2269, "swap_used_mb": 46, "events": 376, "captions": 376, "caption_errors": 0, "answers": 36}
+{"t": 2502.1, "avail_mb": 2189, "swap_used_mb": 46, "events": 377, "captions": 377, "caption_errors": 0, "answers": 36}
+{"answer": {"t": 2506.4, "q": "What is happening right now?", "intent": "describe", "latency_s": 4.348486838978715, "answer": "There are people walking around in the shopping mall. [19:46:52]"}}
+{"t": 2512.1, "avail_mb": 2264, "swap_used_mb": 46, "events": 379, "captions": 379, "caption_errors": 0, "answers": 37}
+{"t": 2522.1, "avail_mb": 2193, "swap_used_mb": 46, "events": 380, "captions": 380, "caption_errors": 0, "answers": 37}
+{"t": 2532.1, "avail_mb": 2236, "swap_used_mb": 46, "events": 382, "captions": 382, "caption_errors": 0, "answers": 37}
+{"t": 2542.1, "avail_mb": 2281, "swap_used_mb": 46, "events": 383, "captions": 383, "caption_errors": 0, "answers": 37}
+{"t": 2552.1, "avail_mb": 2227, "swap_used_mb": 46, "events": 384, "captions": 384, "caption_errors": 0, "answers": 37}
+{"t": 2562.1, "avail_mb": 2222, "swap_used_mb": 46, "events": 386, "captions": 386, "caption_errors": 0, "answers": 37}
+{"t": 2572.1, "avail_mb": 2261, "swap_used_mb": 46, "events": 387, "captions": 387, "caption_errors": 0, "answers": 37}
+{"answer": {"t": 2572.3, "q": "How many people are there?", "intent": "count", "latency_s": 0.10345900803804398, "answer": "I count 9 people in the live frame [19:48:02] (YOLOX detector)."}}
+{"t": 2582.1, "avail_mb": 2214, "swap_used_mb": 46, "events": 388, "captions": 388, "caption_errors": 0, "answers": 38}
+{"t": 2592.1, "avail_mb": 2214, "swap_used_mb": 46, "events": 390, "captions": 390, "caption_errors": 0, "answers": 38}
+{"t": 2602.2, "avail_mb": 2233, "swap_used_mb": 46, "events": 391, "captions": 391, "caption_errors": 0, "answers": 38}
+{"t": 2612.2, "avail_mb": 2271, "swap_used_mb": 46, "events": 393, "captions": 393, "caption_errors": 0, "answers": 38}
+{"t": 2622.2, "avail_mb": 2220, "swap_used_mb": 46, "events": 394, "captions": 394, "caption_errors": 0, "answers": 38}
+{"t": 2632.2, "avail_mb": 2268, "swap_used_mb": 46, "events": 395, "captions": 395, "caption_errors": 0, "answers": 38}
+{"t": 2642.2, "avail_mb": 2193, "swap_used_mb": 46, "events": 396, "captions": 396, "caption_errors": 0, "answers": 38}
+{"answer": {"t": 2647.0, "q": "What happened in the last minute?", "intent": "search", "latency_s": 4.769088889006525, "answer": "In the last minute, the scene shifted from a city street at dusk with pedestrians crossing and cars stopped at red lights to a city street at dusk with pedestrians crossing, cars stopped at red lights"}}
+{"t": 2652.2, "avail_mb": 2189, "swap_used_mb": 46, "events": 397, "captions": 397, "caption_errors": 0, "answers": 39}
+{"t": 2662.2, "avail_mb": 2186, "swap_used_mb": 46, "events": 398, "captions": 398, "caption_errors": 0, "answers": 39}
+{"t": 2672.2, "avail_mb": 2199, "swap_used_mb": 46, "events": 400, "captions": 400, "caption_errors": 0, "answers": 39}
+{"t": 2682.2, "avail_mb": 2237, "swap_used_mb": 46, "events": 402, "captions": 402, "caption_errors": 0, "answers": 39}
+{"t": 2692.2, "avail_mb": 2267, "swap_used_mb": 46, "events": 403, "captions": 403, "caption_errors": 0, "answers": 39}
+{"t": 2702.2, "avail_mb": 2222, "swap_used_mb": 46, "events": 404, "captions": 404, "caption_errors": 0, "answers": 39}
+{"t": 2712.2, "avail_mb": 2270, "swap_used_mb": 46, "events": 405, "captions": 405, "caption_errors": 0, "answers": 39}
+{"answer": {"t": 2712.3, "q": "Take a snapshot", "intent": "snapshot", "latency_s": 0.011346896004397422, "answer": "Snapshot saved [19:50:22]."}}
+{"t": 2722.2, "avail_mb": 2216, "swap_used_mb": 46, "events": 406, "captions": 406, "caption_errors": 0, "answers": 40}
+{"t": 2732.3, "avail_mb": 2221, "swap_used_mb": 46, "events": 407, "captions": 407, "caption_errors": 0, "answers": 40}
+{"t": 2742.3, "avail_mb": 2241, "swap_used_mb": 46, "events": 408, "captions": 408, "caption_errors": 0, "answers": 40}
+{"t": 2752.3, "avail_mb": 2237, "swap_used_mb": 46, "events": 410, "captions": 410, "caption_errors": 0, "answers": 40}
+{"t": 2762.3, "avail_mb": 2202, "swap_used_mb": 46, "events": 411, "captions": 411, "caption_errors": 0, "answers": 40}
+{"t": 2772.3, "avail_mb": 2278, "swap_used_mb": 46, "events": 413, "captions": 413, "caption_errors": 0, "answers": 40}
+{"t": 2782.3, "avail_mb": 2216, "swap_used_mb": 46, "events": 414, "captions": 414, "caption_errors": 0, "answers": 40}
+{"answer": {"t": 2782.4, "q": "How many cars are there?", "intent": "count", "latency_s": 0.10358541697496548, "answer": "I count 5 cars in the live frame [19:51:32] (YOLOX detector)."}}
+{"t": 2792.3, "avail_mb": 2272, "swap_used_mb": 46, "events": 415, "captions": 415, "caption_errors": 0, "answers": 41}
+{"t": 2802.3, "avail_mb": 2222, "swap_used_mb": 46, "events": 416, "captions": 416, "caption_errors": 0, "answers": 41}
+{"t": 2812.3, "avail_mb": 2290, "swap_used_mb": 46, "events": 417, "captions": 417, "caption_errors": 0, "answers": 41}
+{"t": 2822.3, "avail_mb": 2226, "swap_used_mb": 46, "events": 418, "captions": 418, "caption_errors": 0, "answers": 41}
+{"t": 2832.3, "avail_mb": 2199, "swap_used_mb": 46, "events": 419, "captions": 419, "caption_errors": 0, "answers": 41}
+{"t": 2842.3, "avail_mb": 2268, "swap_used_mb": 46, "events": 421, "captions": 421, "caption_errors": 0, "answers": 41}
+{"t": 2852.3, "avail_mb": 2189, "swap_used_mb": 46, "events": 422, "captions": 422, "caption_errors": 0, "answers": 41}
+{"answer": {"t": 2855.4, "q": "Is the road blocked?", "intent": "describe", "latency_s": 3.0206396050052717, "answer": "yes [19:52:42]"}}
+{"t": 2862.4, "avail_mb": 2192, "swap_used_mb": 46, "events": 423, "captions": 423, "caption_errors": 0, "answers": 42}
+{"t": 2872.4, "avail_mb": 2182, "swap_used_mb": 46, "events": 424, "captions": 424, "caption_errors": 0, "answers": 42}
+{"t": 2882.4, "avail_mb": 2183, "swap_used_mb": 46, "events": 425, "captions": 425, "caption_errors": 0, "answers": 42}
+{"t": 2892.4, "avail_mb": 2226, "swap_used_mb": 46, "events": 427, "captions": 427, "caption_errors": 0, "answers": 42}
+{"t": 2902.4, "avail_mb": 2263, "swap_used_mb": 46, "events": 428, "captions": 428, "caption_errors": 0, "answers": 42}
+{"t": 2912.4, "avail_mb": 2217, "swap_used_mb": 46, "events": 429, "captions": 429, "caption_errors": 0, "answers": 42}
+{"t": 2922.4, "avail_mb": 2213, "swap_used_mb": 46, "events": 431, "captions": 431, "caption_errors": 0, "answers": 42}
+{"answer": {"t": 2925.6, "q": "What is happening right now?", "intent": "describe", "latency_s": 3.1708315280266106, "answer": "There are people walking around in the shopping mall. [19:53:52]"}}
+{"t": 2932.4, "avail_mb": 2212, "swap_used_mb": 46, "events": 432, "captions": 432, "caption_errors": 0, "answers": 43}
+{"t": 2942.4, "avail_mb": 2226, "swap_used_mb": 47, "events": 434, "captions": 434, "caption_errors": 0, "answers": 43}
+{"t": 2952.4, "avail_mb": 2271, "swap_used_mb": 47, "events": 435, "captions": 435, "caption_errors": 0, "answers": 43}
+{"t": 2962.4, "avail_mb": 2231, "swap_used_mb": 47, "events": 436, "captions": 436, "caption_errors": 0, "answers": 43}
+{"t": 2972.5, "avail_mb": 2208, "swap_used_mb": 47, "events": 437, "captions": 437, "caption_errors": 0, "answers": 43}
+{"t": 2982.5, "avail_mb": 2201, "swap_used_mb": 47, "events": 438, "captions": 438, "caption_errors": 0, "answers": 43}
+{"t": 2992.5, "avail_mb": 2191, "swap_used_mb": 47, "events": 439, "captions": 439, "caption_errors": 0, "answers": 43}
+{"answer": {"t": 2992.7, "q": "How many people are there?", "intent": "count", "latency_s": 0.18588095298036933, "answer": "I count 4 people in the live frame [19:55:02] (YOLOX detector)."}}
+{"t": 3002.5, "avail_mb": 2191, "swap_used_mb": 47, "events": 441, "captions": 441, "caption_errors": 0, "answers": 44}
+{"t": 3012.5, "avail_mb": 2189, "swap_used_mb": 47, "events": 443, "captions": 443, "caption_errors": 0, "answers": 44}
+{"t": 3022.5, "avail_mb": 2267, "swap_used_mb": 47, "events": 445, "captions": 445, "caption_errors": 0, "answers": 44}
+{"t": 3032.5, "avail_mb": 2236, "swap_used_mb": 47, "events": 446, "captions": 446, "caption_errors": 0, "answers": 44}
+{"t": 3042.5, "avail_mb": 2282, "swap_used_mb": 47, "events": 447, "captions": 447, "caption_errors": 0, "answers": 44}
+{"t": 3052.5, "avail_mb": 2225, "swap_used_mb": 47, "events": 448, "captions": 448, "caption_errors": 0, "answers": 44}
+{"t": 3062.5, "avail_mb": 2229, "swap_used_mb": 47, "events": 449, "captions": 449, "caption_errors": 0, "answers": 44}
+{"answer": {"t": 3068.7, "q": "What happened in the last minute?", "intent": "search", "latency_s": 6.171354630030692, "answer": "In the last minute, the camera captured a bustling multi-level shopping mall with shoppers walking, standing, and browsing stores, and a few people on the lower level near a central atrium. This occur"}}
+{"t": 3072.5, "avail_mb": 2218, "swap_used_mb": 47, "events": 450, "captions": 450, "caption_errors": 0, "answers": 45}
+{"t": 3082.5, "avail_mb": 2223, "swap_used_mb": 47, "events": 452, "captions": 452, "caption_errors": 0, "answers": 45}
+{"t": 3092.5, "avail_mb": 2193, "swap_used_mb": 47, "events": 453, "captions": 453, "caption_errors": 0, "answers": 45}
+{"t": 3102.6, "avail_mb": 2206, "swap_used_mb": 47, "events": 455, "captions": 455, "caption_errors": 0, "answers": 45}
+{"t": 3112.6, "avail_mb": 2202, "swap_used_mb": 47, "events": 456, "captions": 456, "caption_errors": 0, "answers": 45}
+{"t": 3122.6, "avail_mb": 2196, "swap_used_mb": 47, "events": 457, "captions": 457, "caption_errors": 0, "answers": 45}
+{"t": 3132.6, "avail_mb": 2193, "swap_used_mb": 47, "events": 458, "captions": 458, "caption_errors": 0, "answers": 45}
+{"answer": {"t": 3132.6, "q": "Take a snapshot", "intent": "snapshot", "latency_s": 0.0065448369714431465, "answer": "Snapshot saved [19:57:22]."}}
+{"t": 3142.6, "avail_mb": 2209, "swap_used_mb": 47, "events": 460, "captions": 460, "caption_errors": 0, "answers": 46}
+{"t": 3152.6, "avail_mb": 2269, "swap_used_mb": 47, "events": 461, "captions": 461, "caption_errors": 0, "answers": 46}
+{"t": 3162.6, "avail_mb": 2192, "swap_used_mb": 47, "events": 462, "captions": 462, "caption_errors": 0, "answers": 46}
+{"t": 3172.6, "avail_mb": 2233, "swap_used_mb": 47, "events": 464, "captions": 464, "caption_errors": 0, "answers": 46}
+{"t": 3182.6, "avail_mb": 2216, "swap_used_mb": 47, "events": 465, "captions": 465, "caption_errors": 0, "answers": 46}
+{"t": 3192.6, "avail_mb": 2282, "swap_used_mb": 47, "events": 467, "captions": 467, "caption_errors": 0, "answers": 46}
+{"answer": {"t": 3192.8, "q": "How many cars are there?", "intent": "count", "latency_s": 0.13738225295674056, "answer": "I count 5 cars in the live frame [19:58:22] (YOLOX detector)."}}
+{"t": 3202.7, "avail_mb": 2232, "swap_used_mb": 47, "events": 468, "captions": 468, "caption_errors": 0, "answers": 47}
+{"t": 3212.7, "avail_mb": 2268, "swap_used_mb": 47, "events": 469, "captions": 469, "caption_errors": 0, "answers": 47}
+{"t": 3222.7, "avail_mb": 2264, "swap_used_mb": 47, "events": 471, "captions": 471, "caption_errors": 0, "answers": 47}
+{"t": 3232.7, "avail_mb": 2225, "swap_used_mb": 47, "events": 472, "captions": 472, "caption_errors": 0, "answers": 47}
+{"t": 3242.7, "avail_mb": 2237, "swap_used_mb": 47, "events": 474, "captions": 474, "caption_errors": 0, "answers": 47}
+{"t": 3252.7, "avail_mb": 2239, "swap_used_mb": 47, "events": 476, "captions": 476, "caption_errors": 0, "answers": 47}
+{"t": 3262.7, "avail_mb": 2221, "swap_used_mb": 47, "events": 477, "captions": 477, "caption_errors": 0, "answers": 47}
+{"answer": {"t": 3267.8, "q": "Is the road blocked?", "intent": "describe", "latency_s": 5.104605349013582, "answer": "yes [19:59:32]"}}
+{"t": 3272.7, "avail_mb": 2210, "swap_used_mb": 47, "events": 479, "captions": 479, "caption_errors": 0, "answers": 48}
+{"t": 3282.7, "avail_mb": 2264, "swap_used_mb": 47, "events": 480, "captions": 480, "caption_errors": 0, "answers": 48}
+{"t": 3292.7, "avail_mb": 2214, "swap_used_mb": 47, "events": 481, "captions": 481, "caption_errors": 0, "answers": 48}
+{"t": 3302.7, "avail_mb": 2190, "swap_used_mb": 47, "events": 482, "captions": 482, "caption_errors": 0, "answers": 48}
+{"t": 3312.7, "avail_mb": 2183, "swap_used_mb": 47, "events": 483, "captions": 483, "caption_errors": 0, "answers": 48}
+{"t": 3322.8, "avail_mb": 2183, "swap_used_mb": 47, "events": 484, "captions": 484, "caption_errors": 0, "answers": 48}
+{"t": 3332.8, "avail_mb": 2198, "swap_used_mb": 47, "events": 486, "captions": 486, "caption_errors": 0, "answers": 48}
+{"answer": {"t": 3336.2, "q": "What is happening right now?", "intent": "describe", "latency_s": 3.3738333610235713, "answer": "There are people walking around in the shopping mall. [20:00:42]"}}
+{"t": 3342.8, "avail_mb": 2224, "swap_used_mb": 47, "events": 488, "captions": 488, "caption_errors": 0, "answers": 49}
+{"t": 3352.8, "avail_mb": 2214, "swap_used_mb": 47, "events": 490, "captions": 490, "caption_errors": 0, "answers": 49}
+{"t": 3362.8, "avail_mb": 2259, "swap_used_mb": 47, "events": 491, "captions": 491, "caption_errors": 0, "answers": 49}
+{"t": 3372.8, "avail_mb": 2222, "swap_used_mb": 47, "events": 492, "captions": 492, "caption_errors": 0, "answers": 49}
+{"t": 3382.8, "avail_mb": 2226, "swap_used_mb": 47, "events": 493, "captions": 493, "caption_errors": 0, "answers": 49}
+{"t": 3392.8, "avail_mb": 2217, "swap_used_mb": 47, "events": 494, "captions": 494, "caption_errors": 0, "answers": 49}
+{"t": 3402.8, "avail_mb": 2221, "swap_used_mb": 47, "events": 495, "captions": 495, "caption_errors": 0, "answers": 49}
+{"answer": {"t": 3402.9, "q": "How many people are there?", "intent": "count", "latency_s": 0.10630518099060282, "answer": "I count 5 people in the live frame [20:01:52] (YOLOX detector)."}}
+{"t": 3412.8, "avail_mb": 2231, "swap_used_mb": 47, "events": 497, "captions": 497, "caption_errors": 0, "answers": 50}
+{"t": 3422.8, "avail_mb": 2188, "swap_used_mb": 47, "events": 498, "captions": 498, "caption_errors": 0, "answers": 50}
+{"t": 3432.9, "avail_mb": 2219, "swap_used_mb": 47, "events": 500, "captions": 500, "caption_errors": 0, "answers": 50}
+{"t": 3442.9, "avail_mb": 2259, "swap_used_mb": 47, "events": 501, "captions": 501, "caption_errors": 0, "answers": 50}
+{"t": 3452.9, "avail_mb": 2224, "swap_used_mb": 47, "events": 502, "captions": 502, "caption_errors": 0, "answers": 50}
+{"t": 3462.9, "avail_mb": 2264, "swap_used_mb": 47, "events": 503, "captions": 503, "caption_errors": 0, "answers": 50}
+{"t": 3472.9, "avail_mb": 2216, "swap_used_mb": 47, "events": 504, "captions": 504, "caption_errors": 0, "answers": 50}
+{"answer": {"t": 3475.3, "q": "What happened in the last minute?", "intent": "search", "latency_s": 2.3363595199771225, "answer": "In the last minute, the camera captured a bustling multi-level shopping mall with shoppers, pedestrians, and a few vehicles moving through the spacious interior. (10 person, 1 train) This occurred at "}}
+{"t": 3482.9, "avail_mb": 2265, "swap_used_mb": 47, "events": 505, "captions": 505, "caption_errors": 0, "answers": 51}
+{"t": 3492.9, "avail_mb": 2191, "swap_used_mb": 47, "events": 506, "captions": 506, "caption_errors": 0, "answers": 51}
+{"t": 3502.9, "avail_mb": 2211, "swap_used_mb": 47, "events": 508, "captions": 508, "caption_errors": 0, "answers": 51}
+{"t": 3512.9, "avail_mb": 2215, "swap_used_mb": 47, "events": 510, "captions": 510, "caption_errors": 0, "answers": 51}
+{"t": 3522.9, "avail_mb": 2228, "swap_used_mb": 47, "events": 511, "captions": 511, "caption_errors": 0, "answers": 51}
+{"t": 3532.9, "avail_mb": 2216, "swap_used_mb": 47, "events": 512, "captions": 512, "caption_errors": 0, "answers": 51}
+{"t": 3542.9, "avail_mb": 2265, "swap_used_mb": 47, "events": 513, "captions": 513, "caption_errors": 0, "answers": 51}
+{"answer": {"t": 3543.0, "q": "Take a snapshot", "intent": "snapshot", "latency_s": 0.0035299260052852333, "answer": "Snapshot saved [20:04:13]."}}
+{"t": 3553.0, "avail_mb": 2262, "swap_used_mb": 47, "events": 515, "captions": 515, "caption_errors": 0, "answers": 52}
+{"t": 3563.0, "avail_mb": 2218, "swap_used_mb": 47, "events": 516, "captions": 516, "caption_errors": 0, "answers": 52}
+{"t": 3573.0, "avail_mb": 2224, "swap_used_mb": 47, "events": 517, "captions": 517, "caption_errors": 0, "answers": 52}
+{"t": 3583.0, "avail_mb": 2193, "swap_used_mb": 47, "events": 519, "captions": 519, "caption_errors": 0, "answers": 52}
+{"t": 3593.0, "avail_mb": 2226, "swap_used_mb": 47, "events": 521, "captions": 521, "caption_errors": 0, "answers": 52}
+{"summary": {"duration_s": 3593.0, "aborted": null, "samples": 360, "captions_during_soak": 473, "caption_errors_end": 0, "answers": 52, "ask_errors": 0, "answer_latency_s_max": 6.47479004599154, "avail_mb_start": 2318, "avail_mb_end": 2226, "avail_mb_min_after_warmup": 2182, "avail_mb_max_after_warmup": 2290, "avail_slope_mb_per_h_after_warmup": -14.979216152240294, "swap_used_mb_start": 40, "swap_used_mb_end": 47, "warmup_s": 300}}
